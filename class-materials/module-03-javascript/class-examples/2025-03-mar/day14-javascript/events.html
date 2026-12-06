@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event handling</title>
+</head>
+<body>
+    <h1>Event handling</h1>
+    <button id="button_sample">Click or Hover over</button>
+    <p id="output"></p>
+
+    <script>
+    //select elements
+    const event_button = document.getElementById('button_sample');
+    const info = document.getElementById("output");
+
+    handleClick = () => {
+        event_button.style.backgroundColor = "lightgreen";
+        info.textContent = "The button is clicked";
+    }
+
+    handleMouseOver = () => {
+        event_button.style.color = "green";
+        info.textContent = "The mouse is over the button"
+    }
+    handleMouseOut = () => {
+        event_button.style.backgroundColor = "yellow";
+        info.textContent = "The mouse is not over the button"
+    }
+  
+//event listener
+    event_button.addEventListener("click", handleClick);
+    event_button.addEventListener("click", handleMouseOver);
+    event_button.addEventListener("click", handleMouseOut);
+    // execute as anonymous function
+    // button_1.addEventListener("click", () => {output.textContent = "The Button was clicked!";});
+    </script>
+
+
+</body>
+</html>
+
+<!-- 
+element.addEventListener(event, callbackFunction, useCapture);
+
+Parameters
+1. event:
+
+The type of event you want to listen for (e.g., "click", "mouseover", "keydown").
+It is always a string.
+
+2. callbackFunction:
+
+The function that will be called when the event occurs.
+You can define this function inline, reference an existing function, or use an anonymous function.
+
+3. useCapture (optional):
+
+A Boolean value (default is false).
+Determines whether the event is handled during the capture phase (true) or the bubble phase (false).
+You typically don't need to use this in most cases.
+ -->

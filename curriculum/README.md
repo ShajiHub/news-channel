@@ -12,6 +12,6 @@ Each module has one lesson file per class day. Every lesson has the same parts:
 |---|---|
 | [1. HTML and CSS basics](module-01-html-css-basics/) | Ready |
 | [2. Layout, Bootstrap and multi-page sites](module-02-layout-bootstrap-multipage/) | Ready |
-| 3. Forms and JavaScript | Coming next |
-| 4. Python | Planned |
+| [3. Forms and JavaScript](module-03-forms-javascript/) | Ready |
+| 4. Python | Coming next |
 | 5. Django (or Flask) | Planned |

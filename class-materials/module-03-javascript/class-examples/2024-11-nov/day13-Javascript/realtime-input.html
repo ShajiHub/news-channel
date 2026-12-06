@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time Input</title>
+</head>
+<body>
+  <h2>Type Something:</h2>
+  <input type="text" id="inputField" placeholder="Start typing...">
+  <p>Live Preview: <span id="liveText"></span></p>
+
+  <script>
+    const inputField = document.getElementById("inputField");
+    const liveText = document.getElementById("liveText");
+
+    inputField.addEventListener("input", () => {
+      liveText.textContent = inputField.value;
+    });
+  </script>
+</body>
+</html>
+
+<!-- inputField.addEventListener("input", callbackFunction)
+
+addEventListener is a method used to attach an event listener to an HTML element. In this case, we are attaching an event listener to the inputField element (a text input field).
+"input" is the type of event we are listening for.
+The input event fires every time the user types, deletes, or modifies the value in the input field.
+The second argument is a callback function that runs every time the input event is triggered.
+Callback Function (() => { ... })
+
+This is a function that will execute whenever the input event occurs.
+Here, it updates the content of another element (liveText) in real-time.
+inputField.value
+
+The value property of the inputField element holds the current value of the input field.
+For example, if the user types "Hello" in the input field, inputField.value will return "Hello".
+liveText.textContent = inputField.value
+
+liveText refers to an HTML element (e.g., a <span> or <p>) where we want to display the live input.
+textContent sets the visible text of that element.
+This line effectively updates the text of the liveText element to match whatever the user types in the inputField. -->

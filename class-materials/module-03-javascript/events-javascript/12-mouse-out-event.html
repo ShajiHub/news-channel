@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Out Event</title>
+    <script>
+        function mouseOutText() {
+            document.getElementById("text").style.color = "black";
+        }
+    </script>
+</head>
+<body>
+    <p id="text" onmouseout="mouseOutText()" style="color: red;">Hover and then move your mouse away from this text.</p>
+</body>
+</html>
+<!-- The onmouseout event triggers when the mouse moves out of the target element, in this case, changing the text color back to black. -->

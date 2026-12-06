@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        #myButton {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: lightblue;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+    </style>
+</head>
+<body>
+    <!-- <button id="myButton" onclick=handleClick()>Hover, Click, or Hold Me!</button> -->
+    <button id="myButton">Hover, Click, or Hold Me!</button>
+    <p id="output"></p>
+<script>
+    // Select elements
+    const button_1 = document.getElementById("myButton");
+    const output = document.getElementById("output");
+
+    function handleClick(){
+        output.textContent = "The Button was clicked!";
+    }
+
+    function handleMouseOver() {
+            button_1.style.backgroundColor = "lightgreen";
+            output.textContent = "Mouse is over the button!";
+        }
+        function handleMouseOut() {
+            button_1.style.backgroundColor = "lightblue";
+            output.textContent = "Mouse left the button!";
+        }
+
+        function handleMouseDown() {
+            button_1.style.backgroundColor = "orange";
+            output.textContent = "Mouse button is held down!";
+        }
+
+        function handleMouseUp() {
+            button_1.style.backgroundColor = "lightgreen";
+            output.textContent = "Mouse button released!";
+        }
+    //event listener
+
+    button_1.addEventListener("click", handleClick);
+    // button_1.addEventListener("click", ()=>{ output.textContent = "The Button was clicked!";});
+    button_1.addEventListener("mouseover", handleMouseOver);
+    button_1.addEventListener("mouseout", handleMouseOut);
+    button_1.addEventListener("mousedown", handleMouseDown);
+    button_1.addEventListener("mouseup", handleMouseUp);
+    // execute as anonymous function
+    // button_1.addEventListener("click", () => {output.textContent = "The Button was clicked!";});
+
+</script>
+</body>
+</html>
+
+<!-- 
+element.addEventListener(event, callbackFunction, useCapture);
+
+Parameters
+1. event:
+
+The type of event you want to listen for (e.g., "click", "mouseover", "keydown").
+It is always a string.
+
+2. callbackFunction:
+
+The function that will be called when the event occurs.
+You can define this function inline, reference an existing function, or use an anonymous function.
+
+3. useCapture (optional):
+
+A Boolean value (default is false).
+Determines whether the event is handled during the capture phase (true) or the bubble phase (false).
+You typically don't need to use this in most cases.
+ -->

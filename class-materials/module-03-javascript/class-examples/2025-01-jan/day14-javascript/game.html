@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click the Button Game</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        #game-container {
+            position: relative;
+            width: 400px;
+            height: 400px;
+            border: 2px solid black;
+            margin: auto;
+            margin-top: 50px;
+        }
+        #click-btn {
+            position: absolute;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        #score, #timer {
+            font-size: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Click the Button!</h1>
+    <p id="timer">Time Left: 10s</p>
+    <p id="score">Score: 0</p>
+    
+    <div id="game-container">
+        <button id="click-btn">Click Me!</button>
+    </div>
+
+    <script>
+        let score = 0;
+        let timeLeft = 10;
+        const button = document.getElementById("click-btn");
+        const scoreDisplay = document.getElementById("score");
+        const timerDisplay = document.getElementById("timer");
+        const gameContainer = document.getElementById("game-container");
+
+        function moveButton() {
+            const maxX = gameContainer.clientWidth - button.clientWidth;
+            const maxY = gameContainer.clientHeight - button.clientHeight;
+            const randomX = Math.random() * maxX;
+            const randomY = Math.random() * maxY;
+            button.style.left = `${randomX}px`;
+            button.style.top = `${randomY}px`;
+        }
+
+        button.addEventListener("click", () => {
+            score++;
+            scoreDisplay.textContent = `Score: ${score}`;
+            moveButton();
+        });
+
+        const timer = setInterval(() => {
+            timeLeft--;
+            timerDisplay.textContent = `Time Left: ${timeLeft}s`;
+            if (timeLeft === 0) {
+                clearInterval(timer);
+                button.disabled = true;
+                button.textContent = "Game Over!";
+            }
+        }, 1000);
+
+        moveButton(); // Move button to a random position at start
+    </script>
+
+</body>
+</html>

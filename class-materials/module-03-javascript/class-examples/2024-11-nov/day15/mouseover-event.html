@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Over Event</title>
+</head>
+<body>
+<style>
+
+</style>
+    <h1 id="info" onmouseover="change_color()" onmouseout="change_color_1()">Hover over this text</h1>
+    <!-- <h1 id="info" ">Hover over this text</h1> -->
+<!-- internal script -->
+ <script>
+    // function change_color(){
+
+    // }
+    // ES6 way arrow function
+    change_color = () =>{
+        
+        document.getElementById("info").style.color = "red";
+        // console.log(a+b)
+    }
+    change_color_1 = () =>{
+        
+        document.getElementById("info").style.color = "green";
+        // console.log(a+b)
+    }
+
+ </script>
+</body>
+</html>

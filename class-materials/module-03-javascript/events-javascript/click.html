@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnClick Event with CSS</title>
+    <style>
+        #box {
+            width: 200px;
+            height: 200px;
+            background-color: lightblue;
+            text-align: center;
+            line-height: 200px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">Click Me!</div>
+    <button id="changeStyleBtn">Change Style</button>
+
+    <script>
+        // Select elements
+        const box = document.getElementById("box");
+        const button = document.getElementById("changeStyleBtn");
+
+        // Add onclick event
+        button.onclick = () => {
+            box.style.backgroundColor = "lightcoral";
+            box.style.fontSize = "24px";
+            box.style.color = "white";
+            box.textContent = "Style Changed!";
+        };
+    </script>
+</body>
+</html>

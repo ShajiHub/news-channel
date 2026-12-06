@@ -1,0 +1,36 @@
+Breaking Down the Pattern
+1. /^ and `$/
+^: Ensures the match starts at the beginning of the string.
+$: Ensures the match ends at the end of the string.
+This ensures that the entire input string must match the pattern—no extra characters are allowed.
+
+2. [a-zA-Z0-9._-]+
+[a-zA-Z0-9._-]: Matches any letters (a-z, A-Z), digits (0-9), periods (.), underscores (_), or hyphens (-).
++: Ensures there is at least one character from this group.
+This part matches the local part of the email (everything before the @ symbol).
+
+Example Matches:
+john.doe, user_123, hello-world
+
+3. @
+Matches the literal @ symbol in the email address.
+Example Match:
+john.doe@
+
+4. [a-zA-Z0-9.-]+
+[a-zA-Z0-9.-]: Matches any letters, digits, periods (.), or hyphens (-).
++: Ensures there is at least one character from this group.
+This part matches the domain name (everything between the @ symbol and the final dot).
+
+Example Matches:
+example.com, mail-server.io
+
+5. \.
+Matches a literal . (dot).
+The backslash (\) escapes the dot because, in regex, a dot normally matches any character.
+6. [a-zA-Z]{2,6}
+[a-zA-Z]: Matches any letter (uppercase or lowercase).
+{2,6}: Ensures there are 2 to 6 characters. This is used to match the top-level domain (TLD) like .com, .org, .net, .io, etc.
+Example Matches:
+.com, .org, .xyz
+

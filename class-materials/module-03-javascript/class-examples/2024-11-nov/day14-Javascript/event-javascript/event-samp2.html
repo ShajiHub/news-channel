@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore DOM</title>
+</head>
+<body>
+    <style>
+        img{
+            width:200px;
+        }
+    </style>
+    <h2 id="title">Explore DOM</h2>
+    <img id="img_src" src="assets\header-img-1.jpg" alt="image"><br><br><br>
+    <p id="info">This information will change</p>
+    <button onclick="change_to_red()">Red</button>
+    <button onclick="change_to_green()">Green</button>
+    <button onclick="change_to_blue()">Blue</button>
+    <button onclick="changeImage()">change image</button>
+
+
+<script>
+    const information = document.getElementById("info");
+    // const img_source = document.getElementsById("img_src");
+    const img_source = document.getElementById("img_src");
+    //arrow funtions ES6
+    change_to_red = () => {
+        // information.style.color="red";
+        // information.style.fontSize="30px";
+        information.setAttribute("style","color:red; font-size:30px;background-color:yellow;");
+        information.innerHTML = "The button you clicked will change the text to red";
+    }
+    change_to_green = () => {
+        information.setAttribute("style","color:green; font-size:30px;background-color:lightblue;");
+        // information.style.color="green";
+        information.innerHTML = "The button you clicked will change the text to green";
+    }
+    change_to_blue = () => {
+        information.setAttribute("style","color:red; font-size:30px;background-color:yellow;");
+        information.style.color="blue";
+        information.innerHTML = "The button you clicked will change the text to blue";
+    }
+    changeImage = () => {
+        img_source.src = "assets/header-img-2.jpg";
+    }
+
+</script>
+
+</body>
+</html>

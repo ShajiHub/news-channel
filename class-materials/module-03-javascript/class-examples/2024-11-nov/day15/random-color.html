@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Color</title>
+</head>
+<body>
+    <h1>Change Color dynamically</h1>
+    <style>
+        .box{
+            height:300px;
+            width:300px;
+            border: 2px solid black;
+            margin-bottom: 20px;
+            /* background-color: #0000ff;  */
+            /* rgb */
+            /* hexa decimal 0-9 A-F base:16*/
+            /* https://byjus.com/maths/number-system/ */
+        }
+    </style>
+    <div id="box" class="box"></div>
+    <button id="color_button">Press to change the color</button>
+    <script>
+        const c_box =document.getElementById("box");
+        const c_button = document.getElementById("color_button");
+
+        c_button.onclick = () => {
+            // c_box.style.backgroundColor = "red";
+            c_box.style.backgroundColor = random_color();
+        }
+        
+        function random_color(){
+            const hex_value="0123456789ABCDEF";
+            let hex_color = "#";
+            for(let i=0; i<6; i++){
+                hex_color += hex_value[Math.floor(Math.random() * 16)] 
+                // += append or concat
+                // 0 2 5 1 6 10
+                // #02516A
+            }
+            return hex_color;
+
+        }
+
+
+
+    </script>
+</body>
+</html>

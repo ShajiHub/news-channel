@@ -1,0 +1,16 @@
+regEX:
+
+https://www.w3schools.com/jsref/jsref_obj_regexp.asp
+
+https://www.geeksforgeeks.org/javascript-program-to-validate-password-using-regular-expressions/
+
+
+create github account:
+https://github.com
+
+github desktop:
+
+https://desktop.github.com/download/
+
+form validation
+

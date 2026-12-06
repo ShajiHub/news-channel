@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Event</title>
+    <script>
+        function validateForm() {
+            var name = document.forms["myForm"]["name"].value;
+            if (name == "") {
+                alert("Name must be filled out");
+                return false;
+            }
+        }
+    </script>
+</head>
+<body>
+    <form name="myForm" onsubmit="return validateForm()">
+        Name: <input type="text" name="name">
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
+<!-- The onsubmit event triggers form validation before submission. If the name field is empty, an alert appears, and the form will not submit. -->

@@ -1,0 +1,35 @@
+HTML - structure - skeleton
+css - Styling - layout
+javascript - behaviour - dynamic and interactive
+
+key features:
+    - runs directly from web browser
+    - server side , client side
+    - dynamic
+    - event handling
+    - object oriented 
+    - browser compatibility
+uses:
+    - form validation
+    - API
+    - Game development
+    - works with node.js - used for serverside programming
+
+React.js - library(javascript)
+    -dynamic user interface 
+    mobile applications, ecommerce, dashboards(data visualizations), rrealtime data updates,
+    reusable components,updates contents without fullpage reload(REact power SPA ), cross platform
+
+    variables
+    constants
+    data types
+    print - console.log
+    ways to run javascript
+        -code runner 
+        -terminal node filename.js
+    
+    typeof operartor
+    keywords
+    addition vs cocatenation
+    escape character - \
+    uses of backtick 

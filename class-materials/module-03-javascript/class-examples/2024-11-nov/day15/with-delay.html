@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Over Event</title>
+</head>
+<body>
+<style>
+
+</style>
+    <h1 id="info" onmouseover="change_color()" onmouseout="change_color_1()">Hover over this text</h1>
+    <!-- <h1 id="info" ">Hover over this text</h1> -->
+<!-- internal script -->
+ <script>
+    // function change_color(){
+
+    // }
+    // ES6 way arrow function
+    // change_color = () =>{
+        
+    //     document.getElementById("info").style.color = "red";
+    //     // console.log(a+b)
+    // }
+
+    let delayTime;
+    function change_color(){
+        clearTimeout(delayTime);
+        // https://www.w3schools.com/jsref/met_win_settimeout.asp
+        // setTimeout(function(){ x.value = "2 seconds" }, 2000);
+        delayTime = setTimeout(() =>{
+            document.getElementById("info").style.color = "red";
+        },5000);
+    }
+
+    // clearTimeout, setTimeout predefined functions
+    change_color_1 = () =>{
+        clearTimeout(delayTime);
+        delayTime = setTimeout(() => {
+            document.getElementById("info").style.color = "green";
+        },2000);
+
+       
+    }
+
+ </script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Move Div with Arrow Keys</title>
+    <style>
+        body{
+            background-image: url("path.jpg");
+            height:80vh;
+            background-size: cover; /* Makes sure the image covers the entire body */
+            background-position: center; /* Centers the background image */
+            background-repeat: no-repeat; /* Prevents the image from repeating */
+        }
+        #movingDiv {
+            width: 80px;
+            height: 80px;
+            /* background-color: skyblue; */
+            position: absolute;
+            /* top: -50px; */
+            top:20%;
+            left: 5%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            
+            /* line-height: 100px; */
+            
+            font-size: 20px;
+            border-radius: 10px;
+            transition: all 0.1s ease;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- <div id="movingDiv">Move Me!</div> -->
+   <img id="movingDiv" src="spongebob.png" alt="" height="200" width="200">
+
+    <button onclick="moveDiv()">Move</button>
+
+    <script>
+
+    //  window.onload = () => {
+    //     const targetPosition = 200; // Adjust for image size
+    //     movingDiv.style.transition = "top 7s ease";
+    //     movingDiv.style.top = `${targetPosition}px`;
+
+    //     }
+        
+        const movingDiv = document.getElementById("movingDiv");
+        const step = 20; // Movement step in pixels
+
+        let currentPosition = 0;
+        const divWidth = movingDiv.offsetWidth; // Width of the div
+
+        // Get the screen dimensions
+        const screenWidth = window.innerWidth; // Width of the screen
+        const screenHeight = window.innerHeight;
+
+        // Move the div on button click
+        function moveDiv() {
+            movingDiv.style.transform = "scaleX(1)";
+            if (currentPosition < screenWidth - divWidth) {
+                currentPosition += 40; // Adjust the step size as needed
+                movingDiv.style.left = currentPosition + "px";
+            } else {
+                currentPosition = 0; // Reset to starting position
+                movingDiv.style.left = currentPosition + "px";
+            }
+        }
+
+        // Change background color on mouseover
+        // movingDiv.onmouseover = function () {
+        //     movingDiv.style.backgroundColor = "lightgreen";
+        //     movingDiv.style.color = "green";
+        // };
+
+        // Reset background color on mouseout
+        // movingDiv.onmouseout = function () {
+        //     movingDiv.style.backgroundColor = "Yellow";
+        //     movingDiv.style.color = "red";
+        // };
+
+        // Double-click to reset the div to the starting position
+        movingDiv.ondblclick = function () {
+            currentPosition = 0;
+            movingDiv.style.left = currentPosition + "px";
+        };
+
+        // Rotate the div when a key is pressed
+        document.onkeydown = function (event) {
+            if (event.key === "r" || event.key === "R") { // Press "R" to rotate
+                movingDiv.style.transform = "rotate(360deg)";
+            } else if (event.key === "s" || event.key === "S") { // Press "S" to reset rotation
+                movingDiv.style.transform = "rotate(0deg)";
+            }
+        };
+
+      
+        // Listen for keyboard events
+        // https://www.w3schools.com/jsref/met_element_getboundingclientrect.asp
+        document.addEventListener("keydown", (event) => {
+            const current_position = movingDiv.getBoundingClientRect(); // Get the current position of the div
+
+            switch (event.key) {
+                case "ArrowUp": // Move up
+                    if (current_position.top > 65) {//Prevent moving out of the top boundary
+                        movingDiv.style.transition = "none";
+                        movingDiv.style.top = `${current_position.top - step}px`;
+
+                    }
+                    break;
+
+                case "ArrowDown": // Move down
+                    if (current_position.bottom < screenHeight-60) {//Prevent moving out of the bottom boundary
+                        movingDiv.style.transition = "none";
+                        movingDiv.style.top = `${current_position.bottom + step}px`;
+                    }
+                    break;
+
+                case "ArrowLeft": // Move left
+                    if (current_position.left > 60) {//Prevent moving out of the left boundary
+                        movingDiv.style.left = `${current_position.left - step}px`;
+                        movingDiv.style.transform = "scaleX(-1)";
+                        // movingDiv.style.transform += " scaleX(-1)";
+                    }
+                    break;
+
+                case "ArrowRight": // Move right
+                    if (current_position.right < screenWidth-65) {//Prevent moving out of the right boundary
+                        movingDiv.style.left = `${current_position.right + step}px`;
+                        movingDiv.style.transform = "scaleX(1)";
+                    }
+                    break;
+
+                default:
+                    break;
+            }
+        });
+    </script>
+</body>
+</html>

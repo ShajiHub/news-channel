@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marksheet with Table</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    .marksheet-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      border: 2px solid #000;
+      border-radius: 8px;
+      background-color: #ffffff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    th, td {
+      border: 1px solid #000;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #023c66;
+      color: #ffffff;
+    }
+
+    .btn {
+      /* display: inline-block; */
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 5px;
+      text-align: center;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .btn:hover {
+      background-color: #0056b3;
+    }
+
+    .result-table {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="marksheet-container">
+    <h2 style="text-align: center;">Student Marksheet</h2>
+
+    <table>
+      <tr>
+        <th>Student information</th>
+        <th>Marks</th>
+      </tr>
+      <tr>
+        <td>Student Name</td>
+        <td><input type="text" id="name" placeholder="Enter name"></td>
+      </tr>
+      <tr>
+        <td>Subject 1 Marks</td>
+        <td><input type="number" id="subject1" placeholder="Enter marks"></td>
+      </tr>
+      <tr>
+        <td>Subject 2 Marks</td>
+        <td><input type="number" id="subject2" placeholder="Enter marks"></td>
+      </tr>
+      <tr>
+        <td>Subject 3 Marks</td>
+        <td><input type="number" id="subject3" placeholder="Enter marks"></td>
+      </tr>
+      
+    </table>
+
+    <button class="btn" onclick="generateMarksheet()">Generate Marksheet</button>
+
+    <table class="result-table" id="resultTable" style="display: none;">
+      <tr>
+        <th>Student Grade</th>
+        <th>More Info</th>
+      </tr>
+      <tr>
+        <td>Student Name</td>
+        <td id="resultName"></td>
+      </tr>
+      <tr>
+        <td>Total Marks</td>
+        <td id="resultTotal"></td>
+      </tr>
+      <tr>
+        <td>Percentage</td>
+        <td id="resultPercentage"></td>
+      </tr>
+      <tr>
+        <td>Grade</td>
+        <td id="resultGrade"></td>
+      </tr>
+    </table>
+  </div>
+
+  <script>
+    function generateMarksheet() {
+      const sname = document.getElementById('name').value;
+      const marks1 = parseFloat(document.getElementById('subject1').value);
+      const marks2 = parseFloat(document.getElementById('subject2').value);
+      const marks3 = parseFloat(document.getElementById('subject3').value);
+      
+
+      // Validate input
+      if (!sname || isNaN(marks1) || isNaN(marks2) || isNaN(marks3) ) {
+        alert("Please fill all fields correctly.");
+        // return;
+      }
+
+      // Calculate total marks, percentage, and grade
+      const totalMarks = marks1 + marks2 + marks3;
+      const percentage = (totalMarks / 300) * 100;
+      let grade;
+
+      if (percentage >= 90) grade = 'A+';
+      else if (percentage >= 80) grade = 'A';
+      else if (percentage >= 70) grade = 'B+';
+      else if (percentage >= 60) grade = 'B';
+      else if (percentage >= 50) grade = 'C';
+      else grade = 'F';
+
+    //   
+    // switch(true) {
+    //     case percentage >= 90:
+        
+    //     grade = 'A+';
+    //     break;
+    //     case percentage >= 80:
+        
+    //     grade = 'A';
+    //     break;
+    //     case percentage >= 70:
+        
+    //     grade = 'B+';
+    //     break;
+    //     case percentage >= 60:
+        
+    //     grade = 'B';
+    //     break;
+    //     case percentage >= 50:
+        
+    //     grade = 'C';
+    //     break;
+    //     case percentage >= 0:
+        
+    //     grade = 'Fail';
+    //     break;
+    //     default:
+        
+    //     console.log("Invalid value or mark");
+    //     break;
+    // }
+    // 
+
+      // Display results in the table
+      document.getElementById('resultName').textContent = sname;
+      document.getElementById('resultTotal').textContent = `${totalMarks} / 500`;
+      document.getElementById('resultPercentage').textContent = `${percentage.toFixed(2)}%`;
+      document.getElementById('resultGrade').textContent = grade;
+      document.getElementById('resultTable').style.display = 'table';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Context Menu Event</title>
+    <script>
+        function preventContextMenu(event) {
+            event.preventDefault();
+            alert("Right-click is disabled on this paragraph.");
+        }
+    </script>
+</head>
+<body>
+    <p oncontextmenu="preventContextMenu(event)">Right-click on this paragraph to see the event in action.</p>
+</body>
+</html>
+<!-- The oncontextmenu event triggers when the user right-clicks on an element. Here, we prevent the default context menu and show an alert instead. -->

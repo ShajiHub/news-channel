@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Input Validation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    input {
+      padding: 10px;
+      font-size: 18px;
+      border: 2px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .live-preview {
+      margin-top: 20px;
+      font-size: 24px;
+      font-weight: bold;
+      color: #666;
+      transition: color 0.3s;
+    }
+
+    .valid {
+      color: green;
+    }
+
+    .invalid {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <h2>Type Your Username</h2>
+  <input type="text" id="usernameField" placeholder="Enter username">
+  <p class="live-preview" id="livePreview">Live Preview: </p>
+
+  <script>
+    const usernameField = document.getElementById("usernameField");
+    const livePreview = document.getElementById("livePreview");
+
+    usernameField.addEventListener("input", () => {
+      const value = usernameField.value;
+
+      // Update the live preview text
+      livePreview.textContent = `Live Preview: ${value}`;
+
+      // Validate the input length (at least 5 characters)
+      if (value.length >= 5) {
+        livePreview.classList.add("valid");
+        livePreview.classList.remove("invalid");
+      } else {
+        livePreview.classList.add("invalid");
+        livePreview.classList.remove("valid");
+      }
+    });
+  </script>
+</body>
+</html>
