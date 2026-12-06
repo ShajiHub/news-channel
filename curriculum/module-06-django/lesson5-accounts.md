@@ -12,8 +12,8 @@ Let visitors create an account and log in safely.
 - Logging out with a POST form
 
 ## Class examples
-- [`bikeWebsiteProj/bw/views.py`](../../class-materials/module-05-django/bikeWebsiteProj/bw/views.py): sign-up, login, profile and logout using sessions. It saves passwords in its own table as plain text. Compare it with Django's `User` model and talk about why hashing matters.
-- [`bikeWebsiteProj/bw/templates/pages`](../../class-materials/module-05-django/bikeWebsiteProj/bw/templates/pages/): login, signup and profile pages
+- [`bikeWebsiteProj/bw/views.py`](../../class-materials/module-06-django/bikeWebsiteProj/bw/views.py): sign-up, login, profile and logout using sessions. It saves passwords in its own table as plain text. Compare it with Django's `User` model and talk about why hashing matters.
+- [`bikeWebsiteProj/bw/templates/pages`](../../class-materials/module-06-django/bikeWebsiteProj/bw/templates/pages/): login, signup and profile pages
 
 ## Build it into NB News
 1. `SignupForm` in `forms.py`, with `clean_email` (no two accounts with the same email) and `clean_password`. Give the inputs the ids `signup.js` expects (`u_fname`, ...) so the live checks from module 3 still work.

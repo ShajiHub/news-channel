@@ -6,7 +6,7 @@ from django.shortcuts import redirect, render
 from .forms import ContactForm, SignupForm
 from .models import Story
 
-# Each view gets a request and returns a page (module 5, lesson 1).
+# Each view gets a request and returns a page (module 6, lesson 1).
 
 
 def home(request):

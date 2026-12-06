@@ -92,7 +92,7 @@ if (loginLink) {
             msg.textContent = "Please enter your email and password.";
             msg.className = "loginMsg mt-3 mb-0 text-danger";
         } else {
-            // There is no server yet. In module 5 Django checks the account.
+            // There is no server yet. In module 6 Django checks the account.
             msg.textContent = `Welcome back, ${email}!`;
             msg.className = "loginMsg mt-3 mb-0 text-success";
         }

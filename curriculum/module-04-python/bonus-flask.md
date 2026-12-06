@@ -17,4 +17,4 @@ Serve a web page from Python.
 Run it from that folder with `flask --app app run` and open <http://127.0.0.1:5000>.
 
 ## Try it with NB News
-Copy `site/index.html` into `templates/`, and `site/css`, `site/js` and `site/assets` into `static/`. The page loads but the CSS and images do not. Why? (Hint: in Flask the paths start with `/static/`.) Module 5 solves the same problem in Django with `{% static %}`.
+Copy `site/index.html` into `templates/`, and `site/css`, `site/js` and `site/assets` into `static/`. The page loads but the CSS and images do not. Why? (Hint: in Flask the paths start with `/static/`.) Module 6 solves the same problem in Django with `{% static %}`.

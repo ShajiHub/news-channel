@@ -13,8 +13,8 @@ Take what a visitor types, check it on the server, and save it.
 
 ## Class examples
 - [`day19/pyProject/test_app/forms.py`](../../class-materials/week1/django-project/day19/pyProject/test_app/forms.py) and [`views.py`](../../class-materials/week1/django-project/day19/pyProject/test_app/views.py)
-- [`firstproject/.../testapp/views.py`](../../class-materials/module-05-django/firstproject/firstproject/testapp/views.py): contact, enroll and update forms
-- [`bikeWebsiteProj/bw/forms.py`](../../class-materials/module-05-django/bikeWebsiteProj/bw/forms.py)
+- [`firstproject/.../testapp/views.py`](../../class-materials/module-06-django/firstproject/firstproject/testapp/views.py): contact, enroll and update forms
+- [`bikeWebsiteProj/bw/forms.py`](../../class-materials/module-06-django/bikeWebsiteProj/bw/forms.py)
 
 ## Exercise: find the bug
 The day 19 contact view crashes when the form is sent. Compare the field names in `forms.py` (`contact_fname`, ...) with the names the view reads from `cleaned_data` (`user_fname`, ...). Then find the second problem: what does the view return when the form is **not** valid?

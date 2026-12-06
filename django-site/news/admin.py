@@ -2,7 +2,7 @@ from django.contrib import admin
 
 from .models import ContactMessage, Story
 
-# Register the models so they appear at /admin (module 5, lesson 3).
+# Register the models so they appear at /admin (module 6, lesson 3).
 # Create a login for the admin with:  python manage.py createsuperuser
 
 

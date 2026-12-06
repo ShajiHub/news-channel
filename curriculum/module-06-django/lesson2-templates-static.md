@@ -13,7 +13,7 @@ Move the NB News pages into Django without copying the nav bar and footer five t
 ## Class examples
 - [`day18/pyProject/test_app/templates`](../../class-materials/week1/django-project/day18/pyProject/test_app/templates/) and [`day19/.../templates/layout.html`](../../class-materials/week1/django-project/day19/pyProject/test_app/templates/layout.html): NB News split into a layout and pages
 - [`day18/pyProject/test_app/static`](../../class-materials/week1/django-project/day18/pyProject/test_app/static/): the CSS and JavaScript moved over
-- The 2023 projects use the same pattern, for example [`2023-07-jul-myProject/test_app/templates`](../../class-materials/module-05-django/2023-07-jul-myProject/test_app/templates/)
+- The 2023 projects use the same pattern, for example [`2023-07-jul-myProject/test_app/templates`](../../class-materials/module-06-django/2023-07-jul-myProject/test_app/templates/)
 
 ## Build it into NB News
 1. Copy `site/css`, `site/js` and `site/assets` into `news/static/`.

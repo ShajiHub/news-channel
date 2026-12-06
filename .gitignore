@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 db.sqlite3
+sql/nbnews.db
 tempCodeRunnerFile.py
 
 # Editors and OS files
@@ -9,3 +10,4 @@ tempCodeRunnerFile.py
 desktop.ini
 .DS_Store
 Thumbs.db
+presentations/source/node_modules/

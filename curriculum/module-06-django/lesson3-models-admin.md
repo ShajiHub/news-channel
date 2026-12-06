@@ -4,6 +4,7 @@
 Store the news stories in a database and manage them in the admin.
 
 ## Topics
+- From module 5: a model is the `CREATE TABLE` you wrote by hand, and Django writes the SQL for you
 - A model is a table: each attribute is a column (`CharField`, `TextField`, `EmailField`, `DateTimeField`)
 - `python manage.py makemigrations` then `python manage.py migrate`
 - The admin: `python manage.py createsuperuser`, then register the model in `admin.py`
@@ -12,7 +13,7 @@ Store the news stories in a database and manage them in the admin.
 
 ## Class examples
 - [`day17/pyProject/test_app/models.py`](../../class-materials/week1/django-project/day17/pyProject/test_app/models.py) and [`day19/pyProject/test_app/admin.py`](../../class-materials/week1/django-project/day19/pyProject/test_app/admin.py)
-- [`bikeWebsiteProj/bw/models.py`](../../class-materials/module-05-django/bikeWebsiteProj/bw/models.py): bikes with a price, category and image
+- [`bikeWebsiteProj/bw/models.py`](../../class-materials/module-06-django/bikeWebsiteProj/bw/models.py): bikes with a price, category and image
 
 ## Build it into NB News
 1. In `news/models.py` make a `Story` model with `category` (with choices), `title`, `summary`, `image` and `created_at`.

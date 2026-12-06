@@ -14,4 +14,7 @@ Each module has one lesson file per class day. Every lesson has the same parts:
 | [2. Layout, Bootstrap and multi-page sites](module-02-layout-bootstrap-multipage/) | Ready |
 | [3. Forms and JavaScript](module-03-forms-javascript/) | Ready |
 | [4. Python](module-04-python/) | Ready |
-| [5. Django (or Flask)](module-05-django/) | Ready |
+| [5. SQL and databases](module-05-sql-databases/) | Ready |
+| [6. Django (or Flask)](module-06-django/) | Ready |
+
+**Presentations and handouts:** every module has a slide deck and a learner handout in [`presentations/`](../presentations/).

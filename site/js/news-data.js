@@ -1,7 +1,7 @@
 // news-data.js: the stories for the home page cards (module 3, day 14).
 // It is an array of objects. To add a story, copy one object and change it.
 // In module 4 the Python news desk (python/news_desk.py) can write this file for you,
-// and in module 5 the stories come from the Django database instead.
+// and in module 6 the stories come from the Django database instead.
 // Keep the keys in "quotes" so Python can read this file as JSON.
 const stories = [
     {

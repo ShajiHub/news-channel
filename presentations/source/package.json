@@ -1,0 +1,7 @@
+{
+  "name": "nbnews-presentations",
+  "private": true,
+  "description": "Builds the NB News module slide decks",
+  "scripts": { "build": "node build_decks.js ../slides && python3 fix_ppr.py ../slides/*.pptx" },
+  "dependencies": { "pptxgenjs": "^4.0.1" }
+}

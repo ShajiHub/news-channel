@@ -1,8 +1,8 @@
-# Module 5: Django (or Flask)
+# Module 6: Django (or Flask)
 
 In this module NB News becomes a real web application. Python serves the pages, stories come from a database, the contact form saves messages, and visitors can sign up and log in.
 
-The lessons follow the May 2024 class build in [`class-materials/week1/django-project/`](../../class-materials/week1/django-project/) (days 16 to 19), and its step-by-step notes in [`day19/pyProject/info.txt`](../../class-materials/week1/django-project/day19/pyProject/info.txt). More class projects are in [`class-materials/module-05-django/`](../../class-materials/module-05-django/): the 2023 cohorts' projects, `firstproject` (update, enroll and messages pages), and `bikeWebsiteProj` (a shop with sign-up, login, profile and cart). The finished NB News Django site is in [`django-site/`](../../django-site/).
+The lessons follow the May 2024 class build in [`class-materials/week1/django-project/`](../../class-materials/week1/django-project/) (days 16 to 19), and its step-by-step notes in [`day19/pyProject/info.txt`](../../class-materials/week1/django-project/day19/pyProject/info.txt). More class projects are in [`class-materials/module-06-django/`](../../class-materials/module-06-django/): the 2023 cohorts' projects, `firstproject` (update, enroll and messages pages), and `bikeWebsiteProj` (a shop with sign-up, login, profile and cart). The finished NB News Django site is in [`django-site/`](../../django-site/).
 
 | Lesson | Topic | NB News step |
 |---|---|---|
