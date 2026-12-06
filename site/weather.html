@@ -24,6 +24,9 @@
             <a href="index.html"><img class="sLogo" src="assets/bk/weatherBkg.png" alt="NB News logo"></a>
             <a href="#">WATCH NOW</a>
             <a href="signup.html">SIGN UP</a>
+            <!-- module 3: script.js opens the login modal and switches the theme -->
+            <a href="#" id="loginLink">LOGIN</a>
+            <button type="button" id="themeToggle" class="themeToggle" aria-label="Switch to dark theme"><i class="bi bi-moon-fill"></i></button>
         </nav>
         <nav class="navSettings">
             <a href="index.html">HOME</a>
@@ -39,21 +42,22 @@
 
     <main class="mainSettings">
         <h2 class="contactTitle">WEATHER</h2>
-        <!-- module 2, day 11: the layout uses the Bootstrap grid. The numbers are placeholders;
-             in module 3 JavaScript fetches the real forecast. -->
+        <!-- module 2, day 11: the layout uses the Bootstrap grid.
+             module 3, day 16: weather.js fetches the real forecast and replaces the placeholder numbers. -->
         <section class="currentWeather row align-items-center p-4 mb-4">
             <div class="col-md-6 text-center text-md-start">
                 <p class="mb-1">Toronto, ON</p>
-                <p class="currentTemp mb-0">2&deg;C</p>
-                <p class="mb-0">Feels like -3&deg;C &middot; Mostly cloudy</p>
+                <p id="currentTemp" class="currentTemp mb-0">2&deg;C</p>
+                <p id="currentText" class="mb-0">Feels like -3&deg;C &middot; Mostly cloudy</p>
+                <p id="weatherStatus" class="small mt-2 mb-0">Sample data. Loading the live forecast...</p>
             </div>
             <div class="col-md-6 text-center">
-                <i class="bi bi-cloud-sun currentIcon" aria-hidden="true"></i>
+                <i id="currentIcon" class="bi bi-cloud-sun currentIcon" aria-hidden="true"></i>
             </div>
         </section>
 
         <h3 class="stitle mb-3">7-DAY FORECAST</h3>
-        <div class="row row-cols-2 row-cols-md-4 g-3 mb-4 forecastRow">
+        <div id="forecast" class="row row-cols-2 row-cols-md-4 g-3 mb-4 forecastRow">
                 <div class="col">
                     <div class="card text-center h-100 forecastCard">
                         <div class="card-body">
@@ -194,5 +198,6 @@
     </footer>
    
     <script src="js/script.js"></script>
+    <script src="js/weather.js"></script>
 </body>
 </html>

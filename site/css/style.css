@@ -228,3 +228,90 @@ body{
         padding:10px 20px;
     }
 }
+
+/* ---------- module 3 ---------- */
+
+/* greeting under the site name (day 13) */
+.greeting{
+    text-align:center;
+    color:#3232c1;
+    font-weight:700;
+}
+
+/* theme button in the top bar (day 14) */
+.themeToggle{
+    background:none;
+    border:1px solid #e8f22e;
+    border-radius:50%;
+    color:#e8f22e;
+    width:32px;
+    height:32px;
+    float:right;
+    margin:4px 10px;
+}
+
+/* dark theme: script.js adds .dark-theme to <body> (day 14) */
+body.dark-theme{
+    background-color:#121212;
+    color:#eeeeee;
+}
+body.dark-theme .siteName,
+body.dark-theme .featured p{
+    color:#eeeeee;
+}
+body.dark-theme .featured{
+    background-color:#2b2b12;
+}
+body.dark-theme .stitle,
+body.dark-theme .greeting,
+body.dark-theme .contactTitle,
+body.dark-theme .newsCard .card-title{
+    color:#e8f22e;
+}
+body.dark-theme .card{
+    background-color:#1e1e1e;
+    color:#eeeeee;
+}
+body.dark-theme .cformSettings{
+    background-color:#1e1e1e;
+}
+body.dark-theme .footerSettings .text-muted,
+body.dark-theme .footerSettings .link-dark{
+    color:#bbbbbb !important;
+}
+
+/* login modal: hidden until script.js adds .show (day 15) */
+.modalOverlay{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    background-color: rgba(0,0,0,0.6);
+    z-index:1000;      /* above everything, including the back-to-top button */
+    justify-content:center;
+    align-items:center;
+}
+.modalOverlay.show{
+    display:flex;
+}
+.modalBox{
+    position:relative;
+    background-color:#ffffff;
+    color:#000000;
+    border-top:6px solid #e8f22e;
+    border-radius:8px;
+    padding:30px;
+    width:90%;
+    max-width:400px;
+}
+.modalClose{
+    position:absolute;
+    top:8px;
+    right:12px;
+    border:none;
+    background:none;
+    font-size:28px;
+    line-height:1;
+}
