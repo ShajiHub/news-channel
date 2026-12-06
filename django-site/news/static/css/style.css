@@ -1,0 +1,337 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Jersey+25&display=swap');
+
+
+*,html{
+    margin:0;
+}
+body{
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+.navWatch{
+    background-color: black;
+    color:#e8f22e;
+    position:relative;
+}
+.navWatch > a{
+    text-decoration: none;
+    color:#e8f22e;
+    margin-right:20px;
+}
+.sLogo{
+    height:40px;
+    width: 40px;
+}
+.navSettings{
+    
+    background-color: #e8f22e;
+    text-align: center;
+    position: relative;
+}
+.navSettings > a{
+    text-decoration: none;
+    margin-right:40px;
+    font-weight: 700;
+    color:#000000;
+    
+
+}
+/* the link for the page you are on */
+.navSettings > a[aria-current="page"],
+.navSettings > a:hover{
+    color:#e8f22e;
+    background-color: black;
+
+}
+
+.mainSettings{
+   position: relative;
+    width:80%;
+    margin: auto;
+
+}
+.siteName{
+   
+        font-family: "Jersey 25", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+
+        font-size: 60px;
+        text-align: center;
+     
+      
+}
+.stitle{
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 1000;
+    font-style: normal;
+    color:#3232c1;
+}
+
+/* stories settings*/
+    .stories{
+            padding:20px;
+            position:relative;
+    }
+  
+    .storiesTitle{
+        position:relative;
+    }
+    .newsBG{
+        position:relative;
+      
+        background-size: cover;
+        width:100%;
+        /* height:100px; */
+    }
+    /* the headline sits on the photo: .topStory is relative, .aLink is absolute inside it */
+    .topStory{
+        position:relative;
+    }
+    .aLink{
+        position:absolute;
+        bottom:30px;
+        left:30px;
+        right:30px;
+        font-size: 30px;
+        color:#ffffff;
+        text-shadow: 2px 2px 6px #000000;
+    }
+ 
+
+    /* our own class name, so it does not clash with Bootstrap's .container */
+    .storyGrid{
+        display:flex;
+        /* flex-direction: column; */
+        /* flex-direction:column-reverse; */
+        justify-content: center;
+        
+        flex-wrap: wrap;
+    }
+    .imgBG{
+      
+       
+        width:40%;
+        padding:10px 10px;
+        /* padding:40px 40px; */
+        
+
+  
+        
+
+    }
+/* end of stories setings */
+
+/* featured settings*/
+.featured{
+    position: relative;
+    background-color: #f3f396;
+    padding:10px 80px;
+    /* margin: 10px 60px; */
+}
+.News{
+    position: relative;
+}
+/* end of feartured setings */
+/* video section */
+.siteVideo{
+    position: relative;
+    height:500px;
+    background-color: #caee95;
+}
+/* end of video section */
+/* lifestyle section */
+.lifeStyle{
+    position: relative;
+    height:500px;
+    width: auto;
+    background-color: #a495ee;
+    background-image: url(https://images.pexels.com/photos/1369476/pexels-photo-1369476.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2) ;
+    background-size: cover;
+    /* opacity: 0.8; */
+    z-index: 20;
+}
+/* end of lifestyle section */
+
+/* back-to-top button: fixed to the bottom right corner of the screen */
+.topClass{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    height:50px;
+    width:50px;
+    border-radius:50%;
+    background-color: #c71b21;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    z-index: 100;
+}
+.topClass >a> img{
+    
+    width: 100%;
+}
+.footerSettings{
+    width:100%;
+    /* height:100px; */
+    /* background-color: #151510; */
+    /* color:#ffffff; */
+    /* margin:auto; */
+    position:relative;
+    /* font-size: 40px; */
+    bottom: 0;
+    
+    /* text-align: center; */
+}
+/* gray, blue, yellow */
+
+/* news cards (module 2, day 8) */
+.newsCard{
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.2s;
+}
+.newsCard:hover{
+    transform: translateY(-5px);
+}
+.newsCard .card-title{
+    color:#3232c1;
+    font-weight: 1000;
+}
+.newsCard .card-img-top{
+    height:160px;
+    object-fit: cover;
+}
+
+/* responsive design (module 2, day 10): smaller screens */
+@media only screen and (max-width:800px){
+    .mainSettings{
+        width:95%;
+    }
+    .navSettings > a{
+        display:inline-block;
+        margin:4px 10px;
+    }
+    .siteName{
+        font-size: 44px;
+    }
+    .aLink{
+        font-size: 20px;
+        bottom:15px;
+        left:15px;
+    }
+    .imgBG{
+        width:100%;
+    }
+    .featured{
+        padding:10px 20px;
+    }
+}
+
+/* ---------- module 3 ---------- */
+
+/* greeting under the site name (day 13) */
+.greeting{
+    text-align:center;
+    color:#3232c1;
+    font-weight:700;
+}
+
+/* theme button in the top bar (day 14) */
+.themeToggle{
+    background:none;
+    border:1px solid #e8f22e;
+    border-radius:50%;
+    color:#e8f22e;
+    width:32px;
+    height:32px;
+    float:right;
+    margin:4px 10px;
+}
+
+/* dark theme: script.js adds .dark-theme to <body> (day 14) */
+body.dark-theme{
+    background-color:#121212;
+    color:#eeeeee;
+}
+body.dark-theme .siteName,
+body.dark-theme .featured p{
+    color:#eeeeee;
+}
+body.dark-theme .featured{
+    background-color:#2b2b12;
+}
+body.dark-theme .stitle,
+body.dark-theme .greeting,
+body.dark-theme .contactTitle,
+body.dark-theme .newsCard .card-title{
+    color:#e8f22e;
+}
+body.dark-theme .card{
+    background-color:#1e1e1e;
+    color:#eeeeee;
+}
+body.dark-theme .cformSettings{
+    background-color:#1e1e1e;
+}
+body.dark-theme .footerSettings .text-muted,
+body.dark-theme .footerSettings .link-dark{
+    color:#bbbbbb !important;
+}
+
+/* login modal: hidden until script.js adds .show (day 15) */
+.modalOverlay{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    background-color: rgba(0,0,0,0.6);
+    z-index:1000;      /* above everything, including the back-to-top button */
+    justify-content:center;
+    align-items:center;
+}
+.modalOverlay.show{
+    display:flex;
+}
+.modalBox{
+    position:relative;
+    background-color:#ffffff;
+    color:#000000;
+    border-top:6px solid #e8f22e;
+    border-radius:8px;
+    padding:30px;
+    width:90%;
+    max-width:400px;
+}
+.modalClose{
+    position:absolute;
+    top:8px;
+    right:12px;
+    border:none;
+    background:none;
+    font-size:28px;
+    line-height:1;
+}
+
+/* ---------- module 5 (Django) ---------- */
+.navUser{
+    color:#e8f22e;
+    margin-right:10px;
+}
+/* the logout button looks like the other links in the top bar */
+.navLinkButton{
+    background:none;
+    border:none;
+    color:#e8f22e;
+    padding:0;
+}
+.fieldError{
+    color:#b00020;
+    margin:-12px 0 12px;
+}
+.serverErrors{
+    margin-top:10px;
+}

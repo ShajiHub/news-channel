@@ -1,0 +1,22 @@
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+
+<main>
+    <span id="titleInfo">Contact Us</span>
+    <div class="contact_container">
+       <!-- Add form here -->
+       <form class="contactFrm" action="" method="POST">
+         <p style="color:green">{{Message}}</p>
+        <!-- <input type="text" name="contact_fname"><br> -->
+        {%csrf_token%}
+        {{contactForm}}
+       <button type="submit" class="btn btn-primary">Submit</button>
+       </form>
+       <!-- https://docs.djangoproject.com/en/4.2/ref/csrf/ -->
+    </div>
+    
+
+  </main>
+
+  {% endblock %}  

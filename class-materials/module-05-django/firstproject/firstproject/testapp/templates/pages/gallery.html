@@ -1,0 +1,45 @@
+
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+
+<main class="mainContainer">
+    <div id="galleryContainer">  
+    <div class="header" id="myHeader">
+           
+            <div class="galleryTitle">From our Programs!!!</div>
+            <button class="btn btn-success btngrid addspace" onclick="one()">Press to see full-width images </button>
+            <button class="btn btn-success btngrid addspace" onclick="two()">Press to see Two Grid Images</button>
+            <button class="btn btn-success btngrid addspace active" onclick="four()">Press to see Four Grid Images</button>
+            
+    </div>
+    <div class="row"> 
+                    <div class="columnGallery">
+                        
+                        {% load static %}
+                        <img src="{% static 'assets/coding.jpg' %}" alt="coding">
+                        <img src="{% static 'assets/codingYouth.jpg' %}" alt="coding">
+                        <img src="{% static 'assets/siteCover.jpg' %}" alt="coding">
+                        <img src="{% static 'assets/welcome.jpg' %}" alt="coding">
+                        
+                    </div>
+                    <div class="columnGallery">
+                        {% load static %}
+                        <img src="{% static 'assets/coding.jpg' %}" alt="coding">
+                        <img src="{% static 'assets/codingYouth.jpg' %}" alt="coding">
+                        <img src="{% static 'assets/siteCover.jpg' %}" alt="coding">
+                        <img src="{% static 'assets/welcome.jpg' %}" alt="coding">
+                    </div>
+                    <div class="columnGallery">
+                        {% load static %}
+                        <img src="{% static 'assets/coding.jpg' %}" alt="coding">
+                        <img src="{% static 'assets/codingYouth.jpg' %}" alt="coding">
+                        <img src="{% static 'assets/siteCover.jpg' %}" alt="coding">
+                        <img src="{% static 'assets/welcome.jpg' %}" alt="coding">
+                    </div>
+    </div>
+    
+    </div>
+</main>
+
+{% endblock %}

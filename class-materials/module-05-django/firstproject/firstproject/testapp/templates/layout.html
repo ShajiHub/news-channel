@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css'> 
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    
+</head>
+<body>
+<header>
+<ul class="siteNav">
+    <li><a class='active' href="{%url 'home'%}">Home</a></li>
+    <li><a href="/gallery">Gallery</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/contact">Contact</a></li>
+   
+</ul>
+
+</header>
+
+{% block content %}
+{% endblock %}
+ 
+    <footer>
+       <div>Copyright &copy; TNO <span id="currentYear"></span></div> 
+        <div class=" addspace">
+            <a class="addspace" href="#"><i class="fa fa-github" style='color: white'></i></a>
+            <a class="addspace" href="https://www.facebook.com/TNOtoronto/"> <i class='fa fa-facebook' style='color: white'></i></a>
+            <a class=" addspace" href="https://twitter.com/TNOtoronto"> <i class='fa fa-twitter' style='color: white'></i></a>
+          </div>
+          
+    </footer>
+</body>
+{% load static %}
+<script src="{% static 'js/yearspan.js' %}"></script>
+{% load static %}
+<script src="{% static 'js/script.js' %}"></script>
+</html>
+

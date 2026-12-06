@@ -1,0 +1,43 @@
+{% extends "layout.html" %}
+{% load static %}
+
+{% block title %}Sign Up{% endblock %}
+
+{% block content %}
+    <main id="" class="mainSettings">
+        <div>
+        <h2 class="contactTitle">SIGNUP FORM</h2>
+       
+        <form id="formSettings" class="cformSettings" method="post" action="{% url 'signup' %}" novalidate>
+          {% csrf_token %}
+          {{ form.first_name.label_tag }}<br>
+          {{ form.first_name }}<br>
+          {{ form.last_name.label_tag }}<br>
+          {{ form.last_name }}<br>
+          {{ form.email.label_tag }}<br>
+          {{ form.email }}<br>
+          {{ form.password.label_tag }}<br>
+          <!-- module 3, day 15: the eye button shows or hides the password -->
+          <span class="pwdWrap">
+            {{ form.password }}
+            <button type="button" id="togglePwd" class="togglePwd" aria-label="Show password"><i class="bi bi-eye"></i></button>
+          </span><br>
+          <input type="submit" value="Register">
+          <!-- errors from signup.js appear here; errors from Django are listed below it -->
+          <div id="errorMsgs" class="errorMsgs" aria-live="polite"></div>
+          {% if form.errors %}
+          <div class="serverErrors">
+            {% for field in form %}{% for error in field.errors %}<p class="fieldError">{{ error }}</p>{% endfor %}{% endfor %}
+          </div>
+          {% endif %}
+      </form>
+        
+        </div>
+        
+ 
+    </main>
+{% endblock %}
+
+{% block extra_js %}
+    <script src="{% static 'js/signup.js' %}"></script>
+{% endblock %}

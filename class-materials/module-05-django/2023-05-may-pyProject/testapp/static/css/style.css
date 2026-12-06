@@ -1,0 +1,80 @@
+/* :root{
+    --color1: #3f1b79;
+    --color2: #7a1d34;
+    --color3: #1f6139;
+    --color4: #cee152;
+  } */
+*,html{
+    margin:0;
+    box-sizing: border-box;
+}
+main{
+    position: relative;
+    
+ 
+    background-color: rgb(251, 246, 246);
+
+/* inset box-shadow */
+/* box-shadow: h-offset v-offset blur spread color; */
+    /* box-shadow: 0 0 8px inset rgba(213, 206, 206, 0.8);  */
+    /* Box shadow on all sides */
+    /* box-shadow: 0 0 10px 5px #bb2b2b; */
+
+    /*Box shadow with different color on all sides
+     box-shadow: 
+    10px 0px 5px 0px var(--color1),
+    0px 10px 5px 0px var(--color2),
+    -10px 0px 5px 0px var(--color3),
+    0px -10px 5px 0px var(--color4); */
+}
+.box{
+    background-size: cover;
+    position: relative;
+    width:100%;
+    overflow: hidden;
+}
+.mainVideo{
+    position:relative;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+    margin: auto;
+   
+}
+.v-box{
+    position: absolute;
+    top:50px;
+    line-height: 300px;
+    width: 100%;
+}
+
+.v-box > span{
+
+    color: rgb(235, 211, 174);
+    /* display:inline-flex; */
+    line-height: 90px;
+    font-family: 'Inconsolata', monospace;
+    font-size:35px;
+    background-color:#5d56534d;
+}
+
+/* contact settings */
+
+.contact_container{
+    position:relative;
+    max-width: 1000px;
+    padding:20px;
+    margin: auto;
+    margin-top: 60px;
+    
+}
+
+
+/* end of contact settings */
+
+
+
+.foot{
+    bottom: 0;
+    position: relative;
+}

@@ -1,0 +1,23 @@
+{% extends "layout.html" %}
+
+{% block title %}Login{% endblock %}
+
+{% block content %}
+<!-- Django's LoginView uses this template (module 5, lesson 5) -->
+<main class="mainSettings">
+    <h2 class="contactTitle">LOGIN</h2>
+    <form class="cformSettings loginPage" method="post" action="{% url 'login' %}">
+        {% csrf_token %}
+        {% if form.errors %}
+        <p class="fieldError">Your email and password did not match. Please try again.</p>
+        {% endif %}
+        <label for="id_username">Email</label><br>
+        <input type="email" name="username" id="id_username" value="{{ form.username.value|default:'' }}" required><br>
+        <label for="id_password">Password</label><br>
+        <input type="password" name="password" id="id_password" required><br>
+        <input type="hidden" name="next" value="{{ next }}">
+        <button type="submit">Login</button>
+        <p class="mt-3">No account yet? <a href="{% url 'signup' %}">Sign up</a></p>
+    </form>
+</main>
+{% endblock %}

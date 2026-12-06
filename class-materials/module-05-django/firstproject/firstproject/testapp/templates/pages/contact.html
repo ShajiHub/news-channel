@@ -1,0 +1,33 @@
+
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+
+<main class="mainContainer">
+       
+  {% load static %}  
+  <img class="mainContainerImg" src="{% static 'assets/codingYouth.jpg' %}" alt="coding">
+       
+    <h2 class="cText addspace">Contact Us</h2>
+    <div class="contactDiv">
+      {% load static %}
+      <img class="image" src="{% static 'assets/contactImg.jpg' %}" alt="coding">
+    </div>
+    <div class="contactFormDiv">
+        
+    <form class="addspace contactFrm" action="/contact" method="POST">
+      
+      <p style="color: rgb(51, 136, 20)">{{Message}}</p>
+      {% csrf_token %}
+      
+      {{ contactForm }}
+      
+      <button  type="submit" class="btn btn-success">Submit</button>
+      <button  id="update_Contact_button" onclick="window.location='update_contact';" type="submit" class="btn btn-success">Update Contact</button>
+    </form>
+   
+    </div>
+
+</main>
+
+{% endblock %}
