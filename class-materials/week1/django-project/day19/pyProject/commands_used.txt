@@ -1,0 +1,8 @@
+python --version
+python -m pip install --upgrade pip
+python -m pip install django
+python -m django --version
+django-admin startproject test_project .
+py -m manage runserver
+Ctrl+C
+python manage.py startapp test_app

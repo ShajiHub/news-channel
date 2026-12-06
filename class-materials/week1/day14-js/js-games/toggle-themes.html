@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light/Dark Theme</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .light-theme {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        .dark-theme {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .light-theme button {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        .dark-theme button {
+            background-color: #ffffff;
+            color: #000000;
+        }
+    </style>
+</head>
+<body class="light-theme">
+    <h1>Dynamic Light/Dark Theme</h1>
+    <p>Click the button below to toggle between light and dark themes.</p>
+    <button id="themeToggleBtn">Switch to Dark Theme</button>
+    
+
+    <script>
+        const button = document.getElementById("themeToggleBtn");
+        const body = document.body;
+
+        button.onclick = () => {
+            if (body.classList.contains("light-theme")) {
+                body.classList.replace("light-theme", "dark-theme");
+                button.textContent = "Switch to Light Theme";
+            } else {
+                body.classList.replace("dark-theme", "light-theme");
+                button.textContent = "Switch to Dark Theme";
+            }
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Move Div Left to Right</title>
+    <style>
+        /* body { */
+            /* margin: 0; */
+            /* height: 100vh; */
+            /* background-image: url('https://via.placeholder.com/1920x1080'); Background image URL */
+            /* background-size: cover; Cover the entire screen */
+            /* background-position: center; Center the background image */
+        /* } */
+        #movingDiv {
+            width: 100px;
+            height: 100px;
+            background-color: skyblue;
+            position: absolute;
+            top: 50%;
+            left: 0;
+            text-align: center;
+            line-height: 100px;
+            font-size: 20px;
+            border-radius: 10px;
+            transition: left 0.1s ease; /* Smooth transition for movement */
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="movingDiv">Move Me!</div>
+    <button onclick="moveDiv()">Move</button>
+
+    <script>
+        let currentPosition = 0;
+        let currentImageIndex = 0; // Index to track which image to show
+        const body = document.body;
+        const movingDiv = document.getElementById("movingDiv");
+        const divWidth = movingDiv.offsetWidth; // Get the width of the div
+        const screenWidth = window.innerWidth; // Get the width of the screen
+
+        // Array of images to change the background of the div
+        // const images = [
+        //     'https://via.placeholder.com/100x100/FF0000/FFFFFF?text=1', // Red
+        //     'https://via.placeholder.com/100x100/00FF00/FFFFFF?text=2', // Green
+        //     'https://via.placeholder.com/100x100/0000FF/FFFFFF?text=3', // Blue
+        //     'https://via.placeholder.com/100x100/FFFF00/FFFFFF?text=4'  // Yellow
+        // ];
+
+        function moveDiv() {
+            // Check if the div is within screen bounds
+            if (currentPosition < screenWidth - divWidth) {
+                currentPosition += 410; // Move 410px to the right (adjust as needed)
+                movingDiv.style.left = currentPosition + "px"; // Update the left position
+
+                // Update background image of the moving div
+                // currentImageIndex = (currentImageIndex + 1) % images.length; 
+                // Loop through images
+                
+                // Optionally reset the background image or change it back
+                //   body.style.backgroundImage = `url(${images[0]})`; 
+                  // Reset to the first image
+            } else {
+                // Reset position to 0 if the div reaches the end of the screen
+                currentPosition = 0;
+                movingDiv.style.left = currentPosition + "px";
+                // body.style.backgroundImage = `url(${images[currentImageIndex]})`; 
+                // Apply to moving div
+              
+            }
+        }
+    </script>
+
+</body>
+</html>

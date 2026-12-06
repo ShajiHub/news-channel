@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Click the Button</title>
+  
+</head>
+<body>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 50px;
+        }
+
+        button {
+            padding: 20px 30px;
+            font-size: 20px;
+            margin-left:12px;
+            cursor: pointer;
+            border: none;
+            outline: none;
+            transition: background-color 0.5s ease, transform 0.2s ease; /* Smooth transitions for color and scale */
+        }
+        button:hover {
+                transform: scale(1.1); /* Slightly enlarge on hover for extra interactivity */
+                
+        }
+        p {
+            font-size: 18px;
+        }
+    </style>
+
+  <h1>Click the Button Game</h1>
+  <button id="clickButton">Click Me!</button>
+  <button id="resetButton">Reset</button>
+  <p>Score: <span id="score">0</span></p>
+  <p id="message"></p>
+
+  <script>
+        let score = 0;
+        let gameStarted = false;
+
+        const button = document.getElementById("clickButton");
+        const resetButton = document.getElementById("resetButton");
+        const scoreDisplay = document.getElementById("score");
+        const messageDisplay = document.getElementById("message");
+
+        let timer;
+
+        // Generate a random color
+        function getRandomColor() {
+        const letters = "0123456789ABCDEF";
+        let color = "#";
+        for (let i = 0; i < 6; i++) {
+            color += letters[Math.floor(Math.random() * 16)];
+        }
+        return color;
+        }
+
+        // Start the game when the main button is clicked
+        button.addEventListener("click", () => {
+        if (!gameStarted) {
+            gameStarted = true;
+            score = 0;
+            scoreDisplay.textContent = score;
+            messageDisplay.textContent = "Game started! Click as fast as you can!";
+            
+            // Set a 10-second timer
+            timer = setTimeout(() => {
+            gameStarted = false;
+            messageDisplay.textContent = `Time's up! Your final score is ${score}.`;
+            alert(`Time's up! Your final score is ${score}.`);
+            }, 10000); // 10 seconds
+        }
+
+        if (gameStarted) {
+            score++;
+            scoreDisplay.textContent = score;
+
+            // Change button color
+            button.style.backgroundColor = getRandomColor();
+            button.style.color = "white"; // Ensure the text is visible on dark backgrounds
+        }
+        });
+
+        // Reset the game when the reset button is clicked
+        resetButton.addEventListener("click", () => {
+        gameStarted = false;
+        clearTimeout(timer); // Stop any ongoing timer
+        score = 0;
+        scoreDisplay.textContent = score;
+        button.style.color = "black";
+        messageDisplay.textContent = "Game reset. Press the Click Me button to start again!";
+        button.style.backgroundColor = ""; // Reset button color
+        });
+
+
+  </script>
+</body>
+</html>

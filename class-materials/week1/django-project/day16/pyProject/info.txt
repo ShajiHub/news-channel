@@ -1,0 +1,27 @@
+django - python based framework
+it is to help developers with time and setup
+ready to use features CRUd - create, read,update, delete
+
+PIP - Packet management system . install/Manage packages in python
+
+python -m pip install --upgrade pip
+
+To install django
+
+python -m pip install django
+
+To check django version
+
+python -m django --version
+
+To create django project
+
+ django-admin startproject test_project .
+
+ test_project is user defined folder name/ project name
+
+py -m manage runserver
+
+Exit server:
+Ctrl+C
+

@@ -1,0 +1,43 @@
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+
+<main id="" class="mainSettings">
+    <div>
+        <h2 class="contactTitle">CONTACT FORM</h2>
+    <form id="formSettings" class="cformSettings" action="/contact" method="POST">
+        <p style="color:green">{{Message}}</p>
+        <!-- protection against Cross Site Request Forgeries -->
+        {% csrf_token %}  
+        {{ contactForm }}
+ 
+       
+        <button type="submit" class="btn btn-primary">Submit</button>
+      
+
+    </form>
+      <!-- <hr> -->
+        <!-- <input type="text" name="user_msg" id=""><br> -->
+        <!-- <input type="file" name="" id=""> -->
+        <!-- <input type="button" value="Submit"> -->
+        <!-- <button type="reset">Reset</button> -->
+        <!-- <button disabled="disabled">Disable</button> -->
+    </div>
+    <div class="locationContainer">
+        {% load static %}
+        <img class="locBG img1" src="{% static 'assets\locations\office1.jpg' %}" alt="">
+        <img class="locBG img2" src="{% static 'assets\locations\office1.jpg' %}" alt="">
+        <img class="locBG img3" src="{% static 'assets\locations\office1.jpg' %}" alt="">
+        
+    </div>
+    <div class="locationMaps">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5768.745940903796!2d-79.35382512450904!3d43.7027975492226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d4ccef57fd4331%3A0x770267afbe0d55a4!2sTNO%20-%20The%20Neighbourhood%20Organization!5e0!3m2!1sen!2sca!4v1715895312950!5m2!1sen!2sca" width="600" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        
+
+    </div>
+
+
+</main>
+
+{% endblock %}

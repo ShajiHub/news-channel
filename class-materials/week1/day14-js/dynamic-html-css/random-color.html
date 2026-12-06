@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .box{
+            height:200px;
+            width:200px;
+            border: 1px solid black;
+            margin: 10px;
+        }
+    </style>
+    <div id="box" class="box">
+
+    </div>
+    <button id="c_btn">Press to change colors</button>
+
+    <script>
+        const c_btn=document.getElementById("c_btn");
+        const box = document.getElementById("box");
+        c_btn.onclick = () =>{
+            box.style.backgroundColor = getRandomColor();
+        }
+          // Generate random color
+          function getRandomColor() {
+            const letters = "0123456789ABCDEF";
+            let color = "#";
+            for (let i = 0; i < 6; i++) {
+                color += letters[Math.floor(Math.random() * 16)];
+            }
+            return color;
+        }
+    </script>
+</body>
+</html>
+<!-- 
+Step-by-Step Explanation
+const letters = "0123456789ABCDEF";
+
+This string contains all the characters (hexadecimal digits) used in a hexadecimal color code, ranging from 0 to F.
+let color = "#";
+
+Initializes the color variable with a # symbol. Hexadecimal color codes always start with a #.
+for (let i = 0; i < 6; i++) { ... }
+
+A loop runs 6 times to generate each character of the 6-digit color code (e.g., #1A2B3C).
+Math.random() * 16
+
+Generates a random decimal number between 0 (inclusive) and 16 (exclusive).
+Math.floor(Math.random() * 16)
+
+Converts the random decimal into an integer between 0 and 15 (the indices of the letters string).
+letters[Math.floor(Math.random() * 16)]
+
+Picks a random character from the letters string based on the random index.
+color += letters[Math.floor(Math.random() * 16)];
+
+Appends the selected character to the color string.
+return color;
+
+Returns the final color string, which is a valid hexadecimal color (e.g., #A1B2C3).
+Example Execution
+Here’s an example of how the function might run:
+
+Initialize: color = "#"
+First iteration: Append a random value (e.g., 3) → color = "#3"
+Second iteration: Append another random value (e.g., F) → color = "#3F"
+Repeat for 6 iterations → Final result: color = "#3FAB9C"
+The output will always be a valid hexadecimal color. -->
+

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Submenu with Anchor Tags</title>
+    <style>
+        /* Basic styling for the menu */
+        .menu {
+            display: flex;
+            gap: 20px;
+        }
+
+        .submenu {
+            display: none;
+            position: absolute;
+            background-color: #f0f0f0;
+            padding: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .menu-item {
+            position: relative;
+        }
+
+        .menu-item:hover .submenu {
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: #333;
+            padding: 10px;
+            display: block;
+        }
+
+        a:hover {
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+    <nav class="menu">
+        <div class="menu-item">
+            <a href="#">Home</a>
+        </div>
+        <div class="menu-item">
+            <a href="#">About</a>
+            <div class="submenu">
+                <a href="#">Team</a>
+                <a href="#">History</a>
+            </div>
+        </div>
+        <div class="menu-item">
+            <a href="#">Services</a>
+            <div class="submenu">
+                <a href="#">Web Development</a>
+                <a href="#">SEO</a>
+                <a href="#">Marketing</a>
+            </div>
+        </div>
+        <div class="menu-item">
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+</body>
+</html>

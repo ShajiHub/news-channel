@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<style>
+    .top-menu-bar{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .top-menu-bar-items{
+        /* display: flex;
+        justify-content:flex-end; */
+    }
+    .logo {
+            font-size: 30px;
+            font-weight: bold;
+            /* color: #fff; */
+            text-decoration: none;
+
+        }
+    .dropdown-content{
+            display: none;
+            position: absolute;
+            background-color: #444;
+            color: white;
+            min-width: 150px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3);
+            /* z-index: 1; */
+        }
+        /* .dropdown-content a:hover {
+            background-color: #555;
+        } */
+
+        /* Show dropdown on hover */
+        .top-menu-bar-items:hover .dropdown-content,
+        .submenu-item:hover .dropdown-content {
+            display: block;
+            background-color: #555;
+        }
+        .dropdown-content a {
+            color: white;
+            padding: 8px 12px;
+            text-decoration: none;
+            display: block;
+        }
+    
+</style>
+
+    <div class="top-menu-bar">
+        <!-- <div class="top-menu-bar-items">
+            <a href="#" class="logo">MyBrand</a>
+        </div> -->
+
+        
+            <a href="#" class="logo">MyBrand</a>
+        
+
+        <div class="top-menu-bar-items">
+            <!-- https://coolsymbol.com/triangle-symbols.html -->
+            <span>Location: City, Country ▼</span>
+            <div class="dropdown-content">
+                <a href="#city1">City 1</a>
+                <a href="#city2">City 2</a>
+                <a href="#city3">City 3</a>
+            </div>
+        </div>
+
+        <div class="top-menu-bar-items">
+            <input type="text" placeholder="Search...">
+        </div>
+        <div class="top-menu-bar-items">
+            <!-- https://coolsymbol.com/triangle-symbols.html -->
+            <span>My Account ▼</span>
+            <div class="dropdown-content">
+                <a href="#Profile">Profile</a>
+                <a href="#Order">Order</a>
+                <a href="#city3">Logout</a>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>

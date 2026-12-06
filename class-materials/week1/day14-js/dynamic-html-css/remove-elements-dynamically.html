@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remove Elements</title>
+</head>
+<body>
+    <div id="listContainer">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+    <button id="removeBtn">Remove Last Item</button>
+
+    <script>
+        const listContainer = document.getElementById("listContainer");
+        const removeBtn = document.getElementById("removeBtn");
+
+        removeBtn.onclick = () => {
+            if (listContainer.lastElementChild) {
+                listContainer.removeChild(listContainer.lastElementChild);
+            } else {
+                alert("No more items to remove!");
+            }
+        };
+    </script>
+</body>
+</html>

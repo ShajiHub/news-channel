@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Content and Style</title>
+    <style>
+        #message {
+            font-size: 18px;
+            color: #333;
+            padding: 10px;
+            border: 1px solid #ccc;
+            width: fit-content;
+        }
+    </style>
+</head>
+<body>
+    <div id="message">Click the button to update me!</div>
+    <button id="updateBtn">Update</button>
+
+    <script>
+        const message = document.getElementById("message");
+        const updateBtn = document.getElementById("updateBtn");
+
+        updateBtn.onclick = () => {
+            // Update text content
+            message.textContent = "You just updated me dynamically!";
+
+            // Change styles
+            message.style.color = "white";
+            message.style.backgroundColor = "blue";
+            message.style.borderColor = "blue";
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light/Dark Theme with CSS Variables</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --button-bg: #000000;
+            --button-text: #ffffff;
+        }
+
+        [data-theme="dark"] {
+            --bg-color: #000000;
+            --text-color: #ffffff;
+            --button-bg: #ffffff;
+            --button-text: #000000;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        button {
+            background-color: var(--button-bg);
+            color: var(--button-text);
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body data-theme="light">
+    <h1>Dynamic Light/Dark Theme</h1>
+    <p>Click the button below to toggle themes.</p>
+    <button id="themeToggleBtn">Switch to Dark Theme</button>
+
+    <script>
+        
+        const button = document.getElementById("themeToggleBtn");
+        const body = document.body;
+
+        button.onclick = () => {
+            const isDark = body.getAttribute("data-theme") === "dark";
+            body.setAttribute("data-theme", isDark ? "light" : "dark");
+            button.textContent = isDark ? "Switch to Dark Theme" : "Switch to Light Theme";
+        };
+
+    </script>
+</body>
+</html>

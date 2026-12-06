@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light/Dark Theme with LocalStorage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .light-theme {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        .dark-theme {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .light-theme button {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        .dark-theme button {
+            background-color: #ffffff;
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dynamic Light/Dark Theme</h1>
+    <p>Click the button below to toggle between light and dark themes.</p>
+    <button id="themeToggleBtn">Switch to Dark Theme</button>
+
+    <script>
+        const button = document.getElementById("themeToggleBtn");
+        const body = document.body;
+
+        // Load saved theme
+        const savedTheme = localStorage.getItem("theme") || "light-theme";
+        body.classList.add(savedTheme);
+        button.textContent = savedTheme === "dark-theme" ? "Switch to Light Theme" : "Switch to Dark Theme";
+
+        // Toggle theme
+        button.onclick = () => {
+            const isDark = body.classList.contains("dark-theme");
+            body.classList.toggle("dark-theme", !isDark);
+            body.classList.toggle("light-theme", isDark);
+
+            const newTheme = isDark ? "light-theme" : "dark-theme";
+            localStorage.setItem("theme", newTheme);
+
+            button.textContent = isDark ? "Switch to Dark Theme" : "Switch to Light Theme";
+        };
+    </script>
+</body>
+</html>

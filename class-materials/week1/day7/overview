@@ -1,0 +1,10 @@
+image resize
+
+how to align items horizontally
+
+display:flex
+display:inline-block
+float:left
+display:table-cell
+
+

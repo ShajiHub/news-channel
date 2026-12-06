@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Element-Based Light/Dark Themes</title>
+    <style>
+        /* Light Theme Styles */
+        .light-theme {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        /* Dark Theme Styles */
+        .dark-theme {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        /* General Styling */
+        .theme-container {
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        button {
+            margin: 10px 0;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .light-theme button {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        .dark-theme button {
+            background-color: #ffffff;
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+    <div id="header" class="theme-container light-theme">
+        <h2>Header Section</h2>
+        <button id="headerThemeToggle">Toggle Header Theme</button>
+    </div>
+
+    <div id="content" class="theme-container light-theme">
+        <h2>Content Section</h2>
+        <button id="contentThemeToggle">Toggle Content Theme</button>
+    </div>
+
+    <script>
+        // Get elements
+        const header = document.getElementById("header");
+        const content = document.getElementById("content");
+        const headerToggle = document.getElementById("headerThemeToggle");
+        const contentToggle = document.getElementById("contentThemeToggle");
+
+        // Toggle Header Theme
+        headerToggle.onclick = () => {
+            header.classList.toggle("light-theme");
+            header.classList.toggle("dark-theme");
+        };
+
+        // Toggle Content Theme
+        contentToggle.onclick = () => {
+            content.classList.toggle("light-theme");
+            content.classList.toggle("dark-theme");
+        };
+    </script>
+</body>
+</html>

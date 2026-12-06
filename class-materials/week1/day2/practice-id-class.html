@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Program for ID and Class</title>
+    <style>
+
+        /* CSS for class selectors */
+        .highlight {
+            /* highlight with yellow */
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+
+        .blue-text {
+            /* make the text color blue */
+        }
+
+        /* CSS for ID selectors */
+        /* make main heading font size to 24px and sub heding to 18 px */
+        /* find which is missing */
+        /* #main-heading {
+            font-size: 24px;
+            color: green;
+        } */
+        
+
+        #sub-heading {
+        
+            color: green;
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1 id="main-heading">Main Heading</h1>
+    <h2 id="sub-heading">Sub Heading</h2>
+
+    <p class="highlight">This paragraph is highlighted with a yellow background.</p>
+    <p class="text-center">This paragraph is centered.</p>
+    <p class="blue-text">This paragraph has blue text.</p>
+
+    <p class="highlight text-center blue-text">This paragraph has all three classes applied.</p>
+</body>
+
+</html>
+
+<!-- 
+Explanation:
+HTML Structure:
+
+<h1> and <h2> elements have id attributes (id="main-heading" and id="sub-heading" respectively).
+<p> elements have class attributes (class="highlight", class="text-center", class="blue-text", and a combination of all three classes).
+CSS:
+
+#main-heading and #sub-heading are id selectors targeting the respective elements by their id.
+.highlight, .text-center, and .blue-text are class selectors targeting elements with the corresponding class names.
+
+Styling:
+
+.highlight adds a yellow background.
+.text-center centers the text.
+.blue-text changes the text color to blue.
+The id selectors style the headings with specific font sizes and colors.
+ -->

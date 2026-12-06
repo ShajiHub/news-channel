@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catch the Mouse</title>
+  
+</head>
+<body>
+  <style>
+        body {
+          text-align: center;
+          font-family: Arial, sans-serif;
+          margin: 0;
+          height: 100vh;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+
+        #box {
+          width: 50px;
+          height: 50px;
+          background-color: red;
+          position: absolute;
+        }
+
+  </style>
+  <h1>Catch the Mouse</h1>
+  <div id="box"></div>
+  <p id="message"></p>
+  <script>
+    const box = document.getElementById("box");
+    const message = document.getElementById("message");
+
+    box.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - 50);
+      const y = Math.random() * (window.innerHeight - 50);
+
+      box.style.left = `${x}px`;
+      box.style.top = `${y}px`;
+
+      message.textContent = "You almost caught me!";
+    });
+
+  </script>
+</body>
+</html>

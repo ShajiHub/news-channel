@@ -1,0 +1,173 @@
+django - python based framework
+it is to help developers with time and setup
+ready to use features CRUd - create, read,update, delete
+
+PIP - Packet management system . install/Manage packages in python
+
+python -m pip install --upgrade pip
+
+To install django
+
+python -m pip install django
+
+To check django version
+
+python -m django --version
+
+To create django project
+
+ django-admin startproject test_project .
+
+another way:
+py –m django startproject test_project
+
+ test_project is user defined folder name/ project name
+
+py -m manage runserver
+
+Exit server:
+Ctrl+C
+
+change the port of the server 
+
+py -m manage runserver 5000
+
+Exit server:
+Ctrl+C
+
+
+to create the app
+
+python manage.py startapp test_app
+
+
+
+test_app is user defined name you can change it as you want
+
+once test_app is created introduce/add it to setting.py Installed apps in test_project
+
+fill views.py in test_app with following code:
+
+        from django.http import HttpResponse
+
+        # Create your views here.
+        def home(request):
+            return HttpResponse("Hello, Django!")
+
+create urls.py file in test_app
+
+add these commands
+
+    from django.urls import path
+    from test_app import views
+
+    urlpatterns = [
+         path("", views.home, name="home"),
+    ]
+
+Now go to urls.py in test_project and add these codes
+
+
+By default:
+
+from django.contrib import admin
+from django.urls import path
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+]
+
+
+these are the codes you are adding/modifying in the existing one
+
+
+from django.contrib import admin
+from django.urls import path,include  
+
+urlpatterns = [
+    path("",include("test_app.urls")),
+    path('admin/', admin.site.urls),
+]
+
+
+
+test the result by running the server using the following commands
+python -m manage runserver
+
+you must see Hello! Django
+
+
+create static and templates folder
+inside static create js,css,assets folders and transfer all the contents from your regular project
+
+inside templates create pages and extra and create layout.html
+inside pages create individual html files for every pages and transfer the content here
+
+
+split layout.html and other pages
+check
+
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+{% endblock %}
+
+
+go to the layout.html
+and remove all .html extensions there
+In home link replace index.html or layout.html to {%url 'home'%}
+
+make sure all assets, css links, js links changed to python dependancy and all are added in layout.html
+for example
+
+{% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+run server and check
+
+creagte DB model in models.py and conect it in views.py
+
+
+items removed from contact.html pages
+        <label for="ufname">Enter your First name</label><br>
+        <input type="text" name="user_fname" id="ufname" required><br>
+        <label for="">Enter your Last name</label><br>
+        <input type="text" name="user_lname" id=""  required><br>
+        <label for="">Enter your email</label><br>
+        <input type="email" name="user_email" id=""  required><br>
+        <label for="">Enter Sub</label><br>
+        <input type="text" name="user_sub" id="" ><br>
+        <label for="">Enter your message</label><br>
+ 
+        <textarea name="" id="" cols="30" rows="10"></textarea><br>
+
+create forms.py in test_app and create a python from from there
+
+connect the form in contact.html
+and add it in views
+
+Enable administrative interface
+
+first setup
+python manage.py migrate
+
+create super user
+ py -m manage createsuperuser
+
+To create/activate model in admin intereface
+
+py -m manage makemigrations 
+python manage.py migrate
+
+Register model in admin.py
+
+
+    from django.contrib import admin
+    from.models import contactModal
+
+
+    # Register your models here.
+    admin.site.register(contactModal)
+
+
+add validation in views.py for contact page and run

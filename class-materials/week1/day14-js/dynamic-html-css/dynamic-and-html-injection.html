@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic HTML and CSS</title>
+</head>
+<body>
+    <button id="createSectionBtn">Create Section</button>
+
+    <script>
+        const createSectionBtn = document.getElementById("createSectionBtn");
+
+        createSectionBtn.onclick = () => {
+            // Create a new section
+            const section = document.createElement("div");
+
+            // Add content and inline styles
+            section.textContent = "This is a dynamically added section.";
+            section.style.padding = "20px";
+            section.style.margin = "20px 0";
+            section.style.border = "1px solid #333";
+            section.style.backgroundColor = "#f4f4f4";
+
+            // Add section to the body
+            document.body.appendChild(section);
+
+            const div_sec = document.createElement("button");
+
+            // Add content and inline styles
+            div_sec.textContent = "This is a dynamically added button.";
+            div_sec.style.padding = "20px";
+            div_sec.style.margin = "20px 0";
+            div_sec.style.borderRadius = "5px";
+            div_sec.style.border = "none";
+            div_sec.style.backgroundColor = "lightgreen";
+
+            // Add section to the body
+            document.body.appendChild(div_sec);
+        };
+    </script>
+</body>
+</html>
