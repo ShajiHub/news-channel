@@ -1,0 +1,30 @@
+/* Weather page (module 2, day 11) */
+.currentWeather{
+    background-color:#000000;
+    color:#e8f22e;
+    border-radius:12px;
+    margin-left:0;
+    margin-right:0;
+}
+.currentTemp{
+    font-family: "Jersey 25", sans-serif;
+    font-size:80px;
+    line-height:1;
+}
+.currentIcon{
+    font-size:100px;
+}
+.forecastCard{
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+.forecastIcon{
+    font-size:36px;
+    color:#3232c1;
+}
+/* Bootstrap 5.0 has row-cols up to 6, so on large screens we make 7 equal columns ourselves */
+@media (min-width: 992px){
+    .forecastRow > .col{
+        flex: 0 0 auto;
+        width: 14.2857%;
+    }
+}
