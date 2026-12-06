@@ -1,0 +1,170 @@
+<!-- query made in chatgpt: create a car game using html css javascript -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Game</title>
+
+</head>
+<body>
+    <style>
+                        * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                }
+
+                body {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                background-color: #f4f4f4;
+                }
+
+                #gameArea {
+                width: 400px;
+                height: 600px;
+                position: relative;
+                overflow: hidden;
+                background-color: #ddd;
+                border: 2px solid #000;
+                }
+
+                #road {
+                position: absolute;
+                top: 0;
+                left: 50%;
+                width: 200px;
+                height: 100%;
+                background-color: #555;
+                transform: translateX(-50%);
+                border: 2px solid white;
+                overflow: hidden;
+                }
+
+                #car {
+                position: absolute;
+                bottom: 20px;
+                left: 50%;
+                width: 40px;
+                height: 80px;
+                background-color: red;
+                transform: translateX(-50%);
+                }
+
+                .obstacle {
+                position: absolute;
+                top: -80px;
+                left: 50%;
+                width: 40px;
+                height: 80px;
+                background-color: green;
+                transform: translateX(-50%);
+                }
+
+                .gameOver {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                font-size: 2em;
+                color: red;
+                display: none;
+                }
+
+    </style>
+  <div id="gameArea">
+    <div id="road">
+      <div id="car"></div>
+      <div class="obstacle"></div>
+    </div>
+  </div>
+  <script>
+                // Get DOM elements
+            const car = document.getElementById('car');
+            const road = document.getElementById('road');
+            const gameArea = document.getElementById('gameArea');
+
+            // Initial position variables
+            let carPosition = 50;  // percentage position on the road (left-right)
+
+            // Movement and obstacle variables
+            let isGameOver = false;
+            let obstacles = [];
+            let score = 0;
+
+            // Listen for key events to move the car
+            document.addEventListener('keydown', moveCar);
+
+            // Function to move the car
+            function moveCar(event) {
+            if (isGameOver) return;
+
+            if (event.key === 'ArrowLeft' && carPosition > 0) {
+                carPosition -= 5;
+            } else if (event.key === 'ArrowRight' && carPosition < 100) {
+                carPosition += 5;
+            }
+
+            car.style.left = `${carPosition}%`;
+            }
+
+            // Function to create obstacles
+            function createObstacle() {
+            const obstacle = document.createElement('div');
+            obstacle.classList.add('obstacle');
+            obstacle.style.top = `-80px`; // Start above the screen
+            obstacle.style.left = `${Math.random() * 100}%`; // Random left position
+            road.appendChild(obstacle);
+            obstacles.push(obstacle);
+            }
+
+            // Function to update the game state
+            function updateGame() {
+            if (isGameOver) return;
+
+            // Move obstacles down
+            obstacles.forEach(obstacle => {
+                let top = parseFloat(obstacle.style.top);
+                if (top > gameArea.clientHeight) {
+                // Remove obstacle when it goes off screen
+                obstacle.remove();
+                obstacles = obstacles.filter(item => item !== obstacle);
+                score++; // Increase score when an obstacle goes off screen
+                } else {
+                obstacle.style.top = `${top + 2}px`;
+                }
+
+                // Check for collision
+                if (
+                parseFloat(obstacle.style.top) + 80 > gameArea.clientHeight - 20 &&
+                parseFloat(obstacle.style.left) < carPosition + 10 &&
+                parseFloat(obstacle.style.left) + 40 > carPosition - 10
+                ) {
+                gameOver();
+                }
+            });
+
+            // Create a new obstacle every 1.5 seconds
+            if (Math.random() < 0.02) {
+                createObstacle();
+            }
+
+            // Update score and game loop
+            requestAnimationFrame(updateGame);
+            }
+
+            // Function to end the game
+            function gameOver() {
+            isGameOver = true;
+            alert('Game Over! Score: ' + score);
+            }
+
+            // Start the game loop
+            updateGame();
+
+  </script>
+</body>
+</html>

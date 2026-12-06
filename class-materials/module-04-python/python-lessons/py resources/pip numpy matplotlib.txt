@@ -1,0 +1,11 @@
+https://pip.pypa.io/en/stable/installation/
+
+py -m ensurepip --upgrade
+
+pip install numpy   (or)    py -m pip install numpy
+
+py -m pip install matplotlib
+
+---https://matplotlib.org/
+
+

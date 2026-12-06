@@ -1,0 +1,10 @@
+https://www.freecodecamp.org/news/python-projects-for-beginners/
+
+https://hackr.io/blog/python-projects
+
+learn: 
+https://www.javatpoint.com/python-check-number-is-odd-or-even
+
+https://www.geeksforgeeks.org/python-program-to-determine-whether-a-given-number-is-even-or-odd-recursively/
+
+https://hackr.io/blog/python-programming-language

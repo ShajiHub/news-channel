@@ -1,0 +1,35 @@
+Python?
+
+high level language
+simplicity, readability
+platform independent - write once run anywhere - windows,ios,linux
+it has so many libraries
+dynamic - no need of explicitly defining variables
+
+int i = 0;
+let i = 0;
+i=0
+
+object oriented
+it's case sensitive (upper and lower)
+
+# case sensitive
+#fName not equal to fname
+# variables nust not start with number 0-9 a-z A-Z _
+# camel case
+userFirstName = "Raj" # class names 
+#snake case
+user_first_name = "Robert" #variable names
+#Pascal case
+UserFirstName = "Dev" #folder names
+
+uses:
+web development
+data analytics - NumPy, Matplotlib
+Machine learning and analytics
+gaming
+cybersecurity protocols
+serverside/backend tasks
+Mobile application
+
+netflix,google

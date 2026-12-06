@@ -1,0 +1,5 @@
+web development : frameworks - django,flask
+machine learning and data science
+game
+cybersecurity - tools and testing
+database management

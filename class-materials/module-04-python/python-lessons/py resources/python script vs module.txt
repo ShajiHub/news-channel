@@ -1,0 +1,1 @@
+https://realpython.com/if-name-main-python/#:~:text=name%2Dmain%20idiom.-,In%20Short%3A%20It%20Allows%20You%20to%20Execute%20Code%20When%20the,is%20executed%20as%20a%20script.
