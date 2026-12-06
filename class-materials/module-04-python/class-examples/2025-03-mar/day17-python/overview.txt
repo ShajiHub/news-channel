@@ -1,0 +1,20 @@
+Python?
+
+high level language
+simplicity, readability
+platform independent - write once run anywhere - windows,ios,linux
+it has so many libraries
+dynamic - no need of explicitly defining variables
+object oriented
+it's case sensitive
+
+types of case:
+#camel case: method(used mostly in java or javascript)
+userFirstName
+
+#snake case: variables, function names, file names
+user_first_name
+
+#pascal case: class names
+UserFirstName
+

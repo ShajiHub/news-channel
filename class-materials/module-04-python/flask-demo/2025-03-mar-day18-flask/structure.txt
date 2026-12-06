@@ -1,0 +1,33 @@
+/my_flask_app
+│── app.py
+│── /templates
+│   ├── index.html
+│── /static
+│   ├── /css
+│   │   ├── style.css
+│   ├── /js
+│   │   ├── script.js
+│   ├── /images
+│   │   ├── logo.png
+
+
+cmd: pip install flask
+create app.py
+paste this code:
+from flask import Flask
+#import flask class from flask module
+
+app = Flask(__name__)
+#creates the instance of the flask application
+
+@app.route("/") # route decorator / - homepage
+def hello_world():
+    return "<p>Hello, World!</p>"
+
+To run server:
+flask --app app run
+
+to exit: ctrl+c
+
+flask documentation:
+https://flask.palletsprojects.com/en/stable/quickstart/#a-minimal-application

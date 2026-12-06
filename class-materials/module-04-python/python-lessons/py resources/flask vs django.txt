@@ -1,0 +1,10 @@
+https://intellipaat.com/blog/python-web-development-tutorial/#:~:text=Python%20is%20one%20of%20the%20widely%20used%20languages%20to%20build,%2C%20RESTful%20web%20APIs%2C%20etc.
+
+
+
+Django(you do not have to work on a lot of integration and configuration.)
+Django is a Python HTTP framework for building the backend of web applications. It is a batteries-included framework that includes a lot of components, such as ORM, templating engine serializer, etc., for implementing various tasks. One of the reasons for Django’s popularity is that it is quite easy to learn and use, especially because of its pluggable architecture. Django allows you to build small decoupled apps that can be included or plugged into larger projects. In Django, you get apps and projects, where an app is a small self-contained codebase, while a project is a collection of multiple apps.
+
+Django ships with some very powerful libraries for performing several tasks. One of the most popular among these libraries is the object-relational mapper (ORM.) An ORM is a software package that takes care of making database queries and mapping the results back to Python objects, which can be used inside a Python codebase. An ORM is easier to use with other Django libraries, including templating engine, validation, admin panel, etc. Django boosts developer productivity by allowing them to focus less on trivial low-level details and more on solving business problems. This is exactly what has made Django extremely popular.
+
+ if you are a developer with not much experience in web development or if you are tackling a big project and do not wish to deal with annoying low-level details, then Django is the right choice for you. You can also use it if you do not wish to deal with managing individual packages and integrating them later as Django comes with many packages by default so that you do not have to work on a lot of integration and configuration.
