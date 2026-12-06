@@ -29,6 +29,8 @@ This repository is a beginner course. Over five modules you build **NB News**, a
 2. Open this repository folder in VS Code.
 3. Right-click `site/index.html` and choose **Open with Live Server**.
 
+**See it online:** <https://shajihub.github.io/news-channel/> (published from `site/` by [`.github/workflows/pages.yml`](.github/workflows/pages.yml) whenever `main` changes).
+
 To run the Django version, follow [`django-site/README.md`](django-site/README.md).
 
 ## Site requirements (the project brief)
