@@ -1,0 +1,37 @@
+<!-- Add the missing keyframes and CSS to create a glowing button animation.-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <style>
+        @keyframes glowing {
+            ___ {
+                background-color: #ff0000;
+                box-shadow: 0 0 5px #ff0000;
+            }
+            ___ {
+                background-color: #00ff00;
+                box-shadow: 0 0 5px #00ff00;
+            }
+        }
+        .glow-button {
+            background-color: #ff0000;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            animation: glowing ___;
+        }
+    </style>
+
+    <button class="glow-button">Hover Me</button>
+    
+</body>
+</html>

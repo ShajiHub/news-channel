@@ -1,0 +1,42 @@
+<!-- Add JavaScript to create a working countdown timer. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+</head>
+<body>
+    <h2>Countdown: <span id="timer">10</span> seconds</h2>
+    <script>
+        var timeLeft = ___;
+        var timer = setInterval(function() {
+            if (timeLeft <= 0) {
+                clearInterval(timer);
+                document.getElementById("timer").innerHTML = "Time's up!";
+            } else {
+                document.getElementById("timer").innerHTML = ___;
+                timeLeft--;
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
+
+
+<!-- 
+    <script>
+        var timeLeft = 10;
+        var timer = setInterval(function() {
+            if (timeLeft <= 0) {
+                clearInterval(timer);
+                document.getElementById("timer").innerHTML = "Time's up!";
+            } else {
+                document.getElementById("timer").innerHTML = timeLeft;
+                timeLeft--;
+            }
+        }, 1000);
+    </script>
+
+-->

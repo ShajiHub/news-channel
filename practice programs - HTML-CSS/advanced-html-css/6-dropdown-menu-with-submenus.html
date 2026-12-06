@@ -1,0 +1,64 @@
+<!--  Add missing CSS to style the submenu. -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown Menu</title>
+</head>
+<body>
+
+    <style>
+        .menu {
+            position: relative;
+            display: inline-block;
+        }
+        .submenu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: lightgray;
+            min-width: 150px;
+        }
+        .menu:hover .submenu {
+            display: block;
+        }
+    </style>
+
+    <div class="menu">
+        <button>Menu</button>
+        <div class="submenu">
+            <a href="#item1">Item 1</a>
+            <a href="#item2">Item 2</a>
+            <a href="#item3">Item 3</a>
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+<!-- 
+    <style>
+        .menu {
+            position: relative;
+            display: inline-block;
+        }
+        .submenu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: lightgray;
+            min-width: 150px;
+        }
+        .menu:hover .submenu {
+            display: block;
+        }
+    </style>
+
+-->

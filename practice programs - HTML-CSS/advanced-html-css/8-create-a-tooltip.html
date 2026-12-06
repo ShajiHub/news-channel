@@ -1,0 +1,58 @@
+<!-- Add missing CSS to style the tooltip. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tooltip Example</title>
+</head>
+<body>
+
+    <style>
+        .tooltip {
+            position: relative;
+            display: inline-block;
+        }
+        .tooltip .tooltiptext {
+            visibility: hidden;
+            width: 150px;
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 5px;
+            position: ____;
+            top: -5px;
+            left: 105%;
+            z-index: 1;
+        }
+        .tooltip:hover .tooltiptext {
+            visibility: ____;
+        }
+    </style>
+
+    <div class="tooltip">
+        Hover over me
+        <span class="tooltiptext">Tooltip text</span>
+    </div>
+
+</body>
+</html>
+
+<!-- 
+   .tooltip .tooltiptext {
+            visibility: hidden;
+            width: 150px;
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 5px;
+            position: absolute;
+            top: -5px;
+            left: 105%;
+            z-index: 1;
+        }
+        .tooltip:hover .tooltiptext {
+            visibility: visible;
+        }
+-->
