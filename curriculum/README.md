@@ -1,0 +1,17 @@
+# Curriculum
+
+Each module has one lesson file per class day. Every lesson has the same parts:
+
+- **Goal**: what you can do by the end of the day.
+- **Topics**: what the instructor covers.
+- **Class examples**: the files from class to open and read.
+- **Practice**: short exercises to do on your own.
+- **Build it into NB News**: the step that adds to the project in [`site/`](../site/).
+
+| Module | Status |
+|---|---|
+| [1. HTML and CSS basics](module-01-html-css-basics/) | Ready |
+| 2. Layout, Bootstrap and multi-page sites | Coming next |
+| 3. Forms and JavaScript | Planned |
+| 4. Python | Planned |
+| 5. Django (or Flask) | Planned |
