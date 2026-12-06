@@ -22,6 +22,9 @@
             <a href="index.html"><img class="sLogo" src="assets/bk/weatherBkg.png" alt="NB News logo"></a>
             <a href="#">WATCH NOW</a>
             <a href="signup.html">SIGN UP</a>
+            <!-- module 3: script.js opens the login modal and switches the theme -->
+            <a href="#" id="loginLink">LOGIN</a>
+            <button type="button" id="themeToggle" class="themeToggle" aria-label="Switch to dark theme"><i class="bi bi-moon-fill"></i></button>
         </nav>
         <nav class="navSettings">
             <a href="index.html" aria-current="page">HOME</a>
@@ -37,6 +40,8 @@
 
     <main id="" class="mainSettings">
         <p id="home" class="siteName">NB News</p>
+        <!-- module 3, day 13: home.js writes a greeting and today's date here -->
+        <p id="greeting" class="greeting"></p>
         <!-- stories div -->
         <div id="news" class="stories">
             <span class="stitle storiesTitle">TOP STORY</span>
@@ -66,50 +71,10 @@
                 Iaculis nunc sed augue lacus viverra vitae congue eu consequat. Blandit cursus risus at ultrices mi. Amet est placerat in egestas erat imperdiet. Sed velit dignissim sodales ut eu. In nisl nisi scelerisque eu ultrices vitae auctor eu augue. Risus sed vulputate odio ut. Vel quam elementum pulvinar etiam. Non tellus orci ac auctor. At in tellus integer feugiat scelerisque varius morbi enim. Et netus et malesuada fames ac turpis. Urna duis convallis convallis tellus id interdum. Malesuada fames ac turpis egestas integer eget. Ultricies mi eget mauris pharetra et ultrices neque. Porta nibh venenatis cras sed felis eget velit aliquet. Tortor id aliquet lectus proin nibh. Euismod quis viverra nibh cras pulvinar mattis nunc sed. Turpis nunc eget lorem dolor sed viverra ipsum nunc. Sed nisi lacus sed viverra tellus in hac.
             </p>
         </div>
-        <!-- module 2, day 8: Bootstrap grid and cards. 4 cards on a laptop, 2 on a tablet, 1 on a phone -->
+        <!-- module 2, day 8: Bootstrap grid and cards.
+             module 3, day 14: home.js builds the cards from the stories array in news-data.js -->
         <div id="newsDiv" class="News container-fluid my-4">
-            <div class="row g-4">
-                <div id="wNews" class="col-12 col-sm-6 col-lg-3 worldNews">
-                    <div class="card h-100 newsCard">
-                        <img src="assets/bk/newsBG.jpg" class="card-img-top" alt="World news photo">
-                        <div class="card-body">
-                            <h5 class="card-title">WORLD</h5>
-                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
-                            <a href="#" class="btn btn-dark btn-sm">Read more</a>
-                        </div>
-                    </div>
-                </div>
-                <div id="sNews" class="col-12 col-sm-6 col-lg-3 sportsNews">
-                    <div class="card h-100 newsCard">
-                        <img src="assets/bk/sBkg.jpg" class="card-img-top" alt="Sports news photo">
-                        <div class="card-body">
-                            <h5 class="card-title">SPORTS</h5>
-                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
-                            <a href="#" class="btn btn-dark btn-sm">Read more</a>
-                        </div>
-                    </div>
-                </div>
-                <div id="eNews" class="col-12 col-sm-6 col-lg-3 entertainmentNews">
-                    <div class="card h-100 newsCard">
-                        <img src="assets/bk/newsBG.jpg" class="card-img-top" alt="Entertainment news photo">
-                        <div class="card-body">
-                            <h5 class="card-title">ENTERTAINMENT</h5>
-                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
-                            <a href="#" class="btn btn-dark btn-sm">Read more</a>
-                        </div>
-                    </div>
-                </div>
-                <div id="lsNews" class="col-12 col-sm-6 col-lg-3 lifestyleNews">
-                    <div class="card h-100 newsCard">
-                        <img src="assets/bk/sBkg.jpg" class="card-img-top" alt="Lifestyle news photo">
-                        <div class="card-body">
-                            <h5 class="card-title">LIFESTYLE</h5>
-                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
-                            <a href="#" class="btn btn-dark btn-sm">Read more</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <div id="newsCards" class="row g-4"></div>
         </div>
         <div id="sVideo" class="siteVideo">
         
@@ -187,5 +152,7 @@
     </footer>
    
     <script src="js/script.js"></script>
+    <script src="js/news-data.js"></script>
+    <script src="js/home.js"></script>
 </body>
 </html>

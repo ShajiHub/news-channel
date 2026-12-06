@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <style>
+ 
+        #movingDiv {
+            width: 100px;
+            height: 100px;
+            background-color: skyblue;
+            position: absolute;
+            top: 50%;
+            left: 0;
+            text-align: center;
+            line-height: 100px;
+            font-size: 20px;
+            border-radius: 10px;
+            transition: left 0.1s ease; 
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Move div left,right,top,bottom,jump</h1>
+    <div id="movingDiv">Move Me!</div>
+    <button onclick="moveDiv()">Move</button>
+
+    <script>
+        let currentPosition = 0;
+        const movingDiv = document.getElementById("movingDiv");
+        const divWidth = movingDiv.offsetWidth; // Get the width of the div
+        const screenWidth = window.innerWidth; // Get the width of the screen
+
+    
+
+        function moveDiv() {
+            // Check if the div is within screen bounds
+            if (currentPosition < screenWidth - divWidth) {
+                currentPosition += 40; // Move 40px to the right (adjust as needed)
+                movingDiv.style.left = currentPosition + "px"; // Update the left position
+
+               
+            } else {
+               
+               //Add the restore point
+              
+            }
+        }
+    </script>
+
+</body>
+</html>

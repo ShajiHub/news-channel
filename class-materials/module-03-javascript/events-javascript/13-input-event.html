@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Event</title>
+    <script>
+        function updateText() {
+            var inputText = document.getElementById("inputField").value;
+            document.getElementById("output").innerText = inputText;
+        }
+    </script>
+</head>
+<body>
+    <input type="text" id="inputField" oninput="updateText()" placeholder="Type something...">
+    <p>Output: <span id="output"></span></p>
+</body>
+</html>
+<!-- The oninput event triggers whenever the value of the input field changes, displaying the updated text in real-time. -->

@@ -1,0 +1,10 @@
+node.js download link:
+
+https://nodejs.org/en
+
+with javascript - responsive, dynamic and interactive
+focus on functions and features
+dynamic - ex: updating product list dynamically on any e-commerce website
+form-validation - data validation and proper information
+animations - modal popups
+event handling - listens user's actions like-scroll,keypress, click

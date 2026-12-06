@@ -1,0 +1,16 @@
+to see javascript versions:
+
+https://www.w3schools.com/js/js_versions.asp
+
+if
+nested if
+template literals
+interpolation
+
+user input
+
+comparison operators
+
+console from browser
+
+user input - prompt and alert

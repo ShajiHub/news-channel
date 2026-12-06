@@ -1,0 +1,12 @@
+if you want to learn logical gates:
+https://www.electronics-tutorials.ws/boolean/bool_7.html
+Simulator:
+https://academo.org/demos/logic-gate-simulator/
+
+
+switch
+functions
+arrays
+for
+events
+

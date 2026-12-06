@@ -8,7 +8,7 @@ This repository is a beginner course. Over five modules you build **NB News**, a
 |---|---|
 | [`site/`](site/) | The NB News website. This is the working project that grows through the course. |
 | [`curriculum/`](curriculum/) | The lessons: one folder per module, one file per day. Start here. |
-| [`class-materials/`](class-materials/) | The instructor's class files, day by day, including the Python and Django days. |
+| [`class-materials/`](class-materials/) | The instructor's class files, day by day, including the Python and Django days. `module-03-javascript/` has the JavaScript days from the Nov 2024, Jan 2025 and Mar 2025 cohorts. |
 | [`practice programs - HTML-CSS/`](practice%20programs%20-%20HTML-CSS/) | Short practice exercises for HTML, CSS and JavaScript. |
 
 ## The course
@@ -17,11 +17,11 @@ This repository is a beginner course. Over five modules you build **NB News**, a
 |---|---|---|---|
 | [1. HTML and CSS basics](curriculum/module-01-html-css-basics/) | 1 to 4 | Tags, page structure, class and id, colours, fonts, margin and padding | The home page with a nav bar and top story |
 | [2. Layout, Bootstrap and multi-page sites](curriculum/module-02-layout-bootstrap-multipage/) | 5 to 11 | Positioning, Flexbox, grid, Bootstrap, cards, forms, responsive design | News cards, gallery, contact and weather pages, working on phones |
-| 3. Forms and JavaScript | 12 to 16 | Forms, the DOM, events, form validation, local storage | Sign-up validation, login modal, footer year |
+| [3. Forms and JavaScript](curriculum/module-03-forms-javascript/) | 12 to 16 | Variables, if, switch, functions, loops, arrays, events, RegEx validation, fetch | Greeting, news cards from data, dark theme, login modal, live sign-up checks, live weather |
 | 4. Python | 17 to 20 | Variables, if, loops, functions, modules | Small Python programs (to-do list, voting, calculator) |
 | 5. Django (or Flask) | after Python | Projects and apps, templates, static files, models, forms, admin | NB News served by Django, contact form saved to a database |
 
-Modules 3 to 5 are being written. Their class files are already in `class-materials/`.
+Modules 4 and 5 are being written. Their class files are already in `class-materials/`.
 
 ## Running the site
 
@@ -49,3 +49,9 @@ Modules 3 to 5 are being written. Their class files are already in `class-materi
 - Bootstrap icons: <https://icons.getbootstrap.com/>
 - A guide to Flexbox: <https://css-tricks.com/snippets/css/a-guide-to-flexbox/>
 - Placeholder images: <https://placehold.jp/en.html> · Dummy text: <https://loremipsum.io/>
+
+## Credits
+
+This course was written and taught by **Shaji Creative Labs** ([ShajiHub](https://github.com/ShajiHub)) for the Coding for Future program. The class materials, examples, practice programs, project brief and the NB News website design are Shaji Creative Labs' own work from teaching several cohorts.
+
+Claude (an AI assistant from Anthropic) helped organise these materials into this repository: grouping the class files into modules and lessons, writing lesson outlines that point to Shaji Creative Labs' examples, and fixing and extending the website code for each module. All the teaching content comes from Shaji Creative Labs.

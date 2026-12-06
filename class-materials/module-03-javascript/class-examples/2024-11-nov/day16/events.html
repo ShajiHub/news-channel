@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <style>
+        body{
+            background-image: url("path.jpg");
+            /* https://developer.mozilla.org/en-US/docs/Web/CSS/background-position-x */
+            height:80vh;
+            background-size: cover; /* Makes sure the image covers the entire body */
+            background-position: center; /* Centers the background image */
+            background-repeat: no-repeat; /* Prevents the image from repeating */
+        }
+        #spongebob {
+            width: 80px;
+            height: 80px;
+            /* background-color: skyblue; */
+            position: absolute;
+      
+             top:80px;
+             left:8%;
+            text-align: center;
+            /* line-height: 100px; */
+            font-size: 20px;
+            border-radius: 10px;
+            transition: left 0.1s ease; 
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Move div left,right,top,bottom,jump</h1>
+    <!-- <div id="movingDiv">Move Me!</div> -->
+     <img id="spongebob" src="spongebob.png" alt="">
+    <button onclick="moveDiv()">Move</button>
+
+    <script>
+        //  window.onload = () => {
+        // const targetPosition = 200; // Adjust for image size
+        // spongebob.style.transition = "top 3s ease";
+        // spongebob.style.top = `${targetPosition}px`;
+
+        // }
+
+
+
+        let currentPosition = 0;
+        const spongebob = document.getElementById("spongebob");
+        const step = 50; // Movement step in pixels
+        const character_width = spongebob.offsetWidth; // Get the width of the div
+        const screenWidth = window.innerWidth; // Get the width of the screen
+        const screenHeight = window.innerHeight;// Get the height of the screen
+
+    // add onload to fix x and y position
+    // 
+
+        function moveDiv() {
+            // Check if the div is within screen bounds
+            if (currentPosition < screenWidth - character_width) {
+                currentPosition += 440; // Move 440px to the right (adjust as needed)
+                spongebob.style.left = currentPosition + "px"; // Update the left position
+
+               
+            } else {
+               
+                currentPosition = 0; // Reset to starting position
+                spongebob.style.left = currentPosition + "px";
+                
+                alert("Character hits the wall");
+              
+            }
+        }
+
+        // Change background color on mouseover
+        // spongebob.onmouseover = function () {
+        //     spongebob.style.backgroundColor = "lightgreen";
+        //     mspongebob.style.color = "green";
+        // };
+
+        // Reset background color on mouseout
+        // spongebob.onmouseout = function () {
+        //     spongebob.style.backgroundColor = "Yellow";
+        //     spongebob.style.color = "red";
+        // };
+
+        // Keyboard events
+        // document.addEventListener("click", () => {});
+        document.addEventListener("keydown", (event) => {
+            const current_position = spongebob.getBoundingClientRect(); // Get the current position of the element
+            // alert(current_position.left);
+
+            switch (event.key) {
+                case "ArrowUp": // Move up
+                    if (current_position.top > 65) {//Prevent moving out of the top boundary
+                        spongebob.style.transition = "none";
+                        spongebob.style.top = `${current_position.top - step}px`;
+
+                    }
+                    break;
+
+                case "ArrowDown": // Move down
+                    if (current_position.bottom < screenHeight-60) {//Prevent moving out of the bottom boundary
+                        spongebob.style.transition = "none";
+                        spongebob.style.top = `${current_position.bottom + step}px`;
+                    }
+                    break;
+
+                case "ArrowLeft": // Move left
+                    if (current_position.left > 60) {//Prevent moving out of the left boundary
+                        spongebob.style.left = `${current_position.left - step}px`;
+                        spongebob.style.transform = "scaleX(-1)";// flip the image
+                        // spongebob.style.transform += " scaleX(-1)";
+                    }
+                    break;
+
+                case "ArrowRight": // Move right
+                    if (current_position.right < screenWidth-65) {//Prevent moving out of the right boundary
+                        spongebob.style.left = `${current_position.right + step}px`;
+                        spongebob.style.transform = "scaleX(1)";// bring image to normal
+                        
+                    }
+                    else{
+                        alert("Character hits the right wall");
+                    }
+                    break;
+
+                default:
+                    break;
+            }
+        });
+
+
+
+    </script>
+
+</body>
+</html>

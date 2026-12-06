@@ -1,0 +1,14 @@
+To add icon in wewbsite title:
+
+https://www.w3schools.com/html/html_favicon.asp
+
+logical gates simulator:
+
+https://academo.org/demos/logic-gate-simulator/
+
+switch case
+logical AND,OR, NOT
+
+functions:
+
+https://www.w3schools.com/js/js_functions.asp

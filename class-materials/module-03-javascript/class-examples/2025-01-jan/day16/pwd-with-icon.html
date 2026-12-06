@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <style>
+    .password-container {
+      display: flex;
+      align-items: center;
+      position: relative;
+      max-width: 300px;
+    }
+
+    input {
+      padding: 8px 40px 8px 10px;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    .toggle-icon {
+      position: absolute;
+      right: 10px;
+      cursor: pointer;
+      width: 24px;
+      height: 24px;
+    }
+  </style>
+
+
+    <form>
+      <label for="password">Password:</label>
+      <div class="password-container">
+        <input type="password" id="password" name="password" placeholder="Enter your password">
+        <img
+          id="togglePassword" class="toggle-icon" src="https://cdn-icons-png.flaticon.com/512/159/159604.png" alt="Show Password"
+        >
+         <!-- https://www.flaticon.com-->
+        <!-- https://www.flaticon.com/search?word=eyes -->
+        <!-- https://cdn-icons-png.flaticon.com/512/159/159604.png -->
+      </div>
+    </form>
+  
+    <script>
+      const passwordInput = document.getElementById("password");
+      const toggleIcon = document.getElementById("togglePassword");
+  
+      toggleIcon.addEventListener("click", () => {
+        if (passwordInput.type === "password") {
+          passwordInput.type = "text"; // Show password
+          toggleIcon.src = "https://cdn-icons-png.flaticon.com/512/565/565655.png"; // Eye-off icon
+          toggleIcon.alt = "Hide Password";
+        } else {
+          passwordInput.type = "password"; // Hide password
+          toggleIcon.src = "https://cdn-icons-png.flaticon.com/512/159/159604.png"; // Eye icon
+          toggleIcon.alt = "Show Password";
+        }
+      });
+    </script>
+</body>
+</html>

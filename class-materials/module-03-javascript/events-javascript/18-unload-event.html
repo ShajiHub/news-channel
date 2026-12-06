@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unload Event</title>
+    <script>
+        function unloadPage() {
+            return "Are you sure you want to leave?";
+        }
+    </script>
+</head>
+<body>
+    <h1>Unload event example</h1>
+    <p>Try leaving this page.</p>
+    <script>
+        window.onbeforeunload = unloadPage;
+    </script>
+</body>
+</html>
+<!-- The onbeforeunload event triggers when the user tries to leave the page. A message can be shown to confirm if they want to exit. -->

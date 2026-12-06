@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marksheet</title>
+
+</head>
+<body>
+
+    
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    .marksheet-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      border: 2px solid #000;
+      border-radius: 8px;
+      background-color: #f9f9f9;
+    }
+
+    input[type="text"], input[type="number"] {
+      width: 80%;
+      margin-bottom: 10px;
+      padding: 10px;
+      font-size: 18px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      background-color: #007bff;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    .result {
+      margin-top: 20px;
+      padding: 15px;
+      border: 1px solid #000;
+      background-color: #e6e9ff;
+    }
+
+    .result h3 {
+      margin-bottom: 10px;
+    }
+  </style>
+  
+
+
+  <div class="marksheet-container">
+    <h2>Student Marksheet</h2>
+    <label for="name">Student Name :</label>
+    <input type="text" id="name" placeholder="Enter student name" required>
+
+    <label for="subject1">Subject 1 Marks:</label>
+    <input type="number" id="subject1" required>
+
+    <label for="subject2">Subject 2 Marks:</label>
+    <input type="number" id="subject2" required>
+
+    <label for="subject3">Subject 3 Marks:</label>
+    <input type="number" id="subject3" required>
+
+  
+
+    <button onclick="generateMarksheet()">Generate Marksheet</button>
+
+    <div id="result" class="result" style="display: none;">
+      <h3>Marksheet</h3>
+      <p id="studentName"></p>
+      <p id="totalMarks"></p>
+      <p id="percentage"></p>
+      <p id="grade"></p>
+    </div>
+  </div>
+
+  <script>
+    function generateMarksheet() {
+      // Get input values
+      const name = document.getElementById('name').value;
+      const marks1 = parseFloat(document.getElementById('subject1').value);
+      const marks2 = parseFloat(document.getElementById('subject2').value);
+      const marks3 = parseFloat(document.getElementById('subject3').value);
+      const marks4 = parseFloat(document.getElementById('subject4').value);
+      const marks5 = parseFloat(document.getElementById('subject5').value);
+
+      // Check if all inputs are filled
+      if (!name || isNaN(marks1) || isNaN(marks2) || isNaN(marks3)) {
+        alert("Please fill out all fields correctly.");
+        return;
+      }
+
+      // Calculate total marks and percentage
+      const totalMarks = marks1 + marks2 + marks3 + marks4 + marks5;
+      const percentage = (totalMarks / 300) * 100;
+
+      // Determine grade
+      let grade;
+      if (percentage >= 90) {
+        grade = 'A+';
+      } else if (percentage >= 80) {
+        grade = 'A';
+      } else if (percentage >= 70) {
+        grade = 'B+';
+      } else if (percentage >= 60) {
+        grade = 'B';
+      } else if (percentage >= 50) {
+        grade = 'C';
+      } else {
+        grade = 'F';
+      }
+
+
+    //   
+    // switch(true) {
+    //     case percentage >= 90:
+        
+    //     grade = 'A+';
+    //     break;
+    //     case percentage >= 80:
+        
+    //     grade = 'A';
+    //     break;
+    //     case percentage >= 70:
+        
+    //     grade = 'B+';
+    //     break;
+    //     case percentage >= 60:
+        
+    //     grade = 'B';
+    //     break;
+    //     case percentage >= 50:
+        
+    //     grade = 'C';
+    //     break;
+    //     case percentage >= 0:
+        
+    //     grade = 'Fail';
+    //     break;
+    //     default:
+        
+    //     console.log("Invalid value or mark");
+    //     break;
+    // }
+    // 
+
+      // Display results
+      document.getElementById('studentName').textContent = `Student Name: ${name}`;
+      document.getElementById('totalMarks').textContent = `Total Marks: ${totalMarks}/500`;
+      document.getElementById('percentage').textContent = `Percentage: ${percentage.toFixed(2)}%`;
+      document.getElementById('grade').textContent = `Grade: ${grade}`;
+      document.getElementById('result').style.display = 'block';
+    }
+  </script>
+</body>
+</html>

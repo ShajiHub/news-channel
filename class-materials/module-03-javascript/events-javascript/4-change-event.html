@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Event</title>
+    <script>
+        function showSelection() {
+            var select = document.getElementById("dropdown");
+            var selectedOption = select.options[select.selectedIndex].text;
+            document.getElementById("output").innerHTML = "You selected: " + selectedOption;
+        }
+    </script>
+</head>
+<body>
+    <select id="dropdown" onchange="showSelection()">
+        <option value="1">Option 1</option>
+        <option value="2">Option 2</option>
+        <option value="3">Option 3</option>
+    </select>
+    <p id="output"></p>
+</body>
+</html>
+<!-- The onchange event triggers the showSelection() function when the user selects an option from the dropdown menu. -->

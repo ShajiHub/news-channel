@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkbox Example</title>
+</head>
+<body>
+  <h2>Select Your Favorite Colors:</h2>
+  <label><input type="checkbox" id="red" value="Red"> Red</label><br>
+  <label><input type="checkbox" id="blue" value="Blue"> Blue</label><br>
+  <label><input type="checkbox" id="green" value="Green"> Green</label><br>
+  <button onclick="showColors()">Submit</button>
+
+  <p id="result"></p>
+
+  <script>
+    function showColors() {
+      const colors = [];
+      if (document.getElementById("red").checked) colors.push("Red");
+      if (document.getElementById("blue").checked) colors.push("Blue");
+      if (document.getElementById("green").checked) colors.push("Green");
+
+      const result = document.getElementById("result");
+      result.textContent = colors.length
+        ? `You selected: ${colors.join(", ")}`
+        : "No colors selected.";
+    }
+  </script>
+</body>
+</html>

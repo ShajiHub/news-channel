@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Focus Event</title>
+    <script>
+        function focusSelectOption() {
+            document.getElementById("status").innerHTML = "Select box is focused";
+        }
+
+        function blurSelectOption() {
+            document.getElementById("status").innerHTML = "Select box is blurred";
+        }
+    </script>
+</head>
+<body>
+    <select onfocus="focusSelectOption()" onblur="blurSelectOption()">
+        <option value="option1">Option 1</option>
+        <option value="option2">Option 2</option>
+    </select>
+    <p id="status"></p>
+</body>
+</html>
+<!-- The onfocus event shows a message when the user focuses on a select box, and onblur hides it when focus is lost. -->

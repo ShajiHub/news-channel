@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copy Event</title>
+    <script>
+        function copyEvent() {
+            alert("Text copied!");
+        }
+    </script>
+</head>
+<body>
+    <p id="copyText" oncopy="copyEvent()">Copy this text.</p>
+</body>
+</html>
+<!-- The oncopy event triggers when the user copies text from the paragraph, displaying an alert that the text has been copied. -->

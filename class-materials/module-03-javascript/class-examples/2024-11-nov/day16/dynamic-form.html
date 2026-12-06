@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic form</title>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .form-field-container {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .form-field-container input {
+            flex: 1;
+            padding: 10px;
+            margin-right: 10px;
+            font-size: 16px;
+        }
+
+        .form-field-container button {
+            padding: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #ff4c4c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        #addFieldBtn {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+    </style>
+
+    <form id="dynamicForm" action="">
+
+        <div class="form-field-container">
+            <input type="text" placeholder="Enter your name" id="" name="" required>
+            <button type="button" class="removeBtn">Remove</button>
+        </div>
+        <!-- <div></div> -->
+    </form>
+    <button id="addFieldBtn">Add Field</button>
+
+    <script>
+        const form = document.getElementById("dynamicForm");
+        const addFieldBtn = document.getElementById("addFieldBtn");
+
+
+        //Add new field
+        addFieldBtn.onclick = () => {
+            const formField = document.createElement("div");  // <div></div> 
+            formField.className="form-field-container";  // <div class="form-field-container"></div>
+
+            const input = document.createElement("input");  // <input></input>
+            input.type="text";  // <input type="text"></input>
+            input.placeholder="Enter your name";//<input type="text" placeholder="Enter your name" ></input>
+            input.required = true;//  <input type="text" placeholder="Enter your name" required>
+
+            const removeBtn = document.createElement("button");  // <button></button>
+            removeBtn.type = "button";
+            removeBtn.className = "removeBtn";
+            removeBtn.textContent = "Remove";
+            removeBtn.style.backgroundColor = "red";
+
+            // Append  the child
+            formField.appendChild(input);
+            formField.appendChild(removeBtn);
+            form.appendChild(formField);
+
+            // add event to remove the child field
+            removeBtn.onclick = () => formField.remove();
+        }
+
+        // for initial function
+        document.querySelector(".removeBtn").onclick = function () {
+                this.parentElement.remove();
+        };
+        
+    </script>
+</body>
+</html>

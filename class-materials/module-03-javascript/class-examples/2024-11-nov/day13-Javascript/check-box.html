@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkbox Value with JavaScript</title>
+</head>
+<body>
+  <h2>Choose Your Hobbies</h2>
+  <label>
+    <input type="checkbox" name="hobby" value="Reading"> Reading
+  </label>
+  <br>
+  <label>
+    <input type="checkbox" name="hobby" value="Traveling"> Traveling
+  </label>
+  <br>
+  <label>
+    <input type="checkbox" name="hobby" value="Gaming"> Gaming
+  </label>
+  <br>
+  <button id="showValues">Show Selected Hobbies</button>
+
+  <p><strong>Selected Hobbies:</strong> <span id="selectedHobbies"></span></p>
+
+  <script>
+
+    const button = document.getElementById("showValues");
+    const output = document.getElementById("selectedHobbies");
+
+    button.addEventListener("click", () => {
+      // Select all checked checkboxes
+      const selectedCheckboxes = document.querySelectorAll('input[name="hobby"]:checked');
+      
+      // Map the values of checked boxes
+      const values = Array.from(selectedCheckboxes).map((checkbox) => checkbox.value);
+      
+      // Display selected values
+      output.textContent = values.join(", ") || "None";
+    });
+  </script>
+</body>
+</html>
+
+<!-- <input type="checkbox" value="Apple" checked>
+<input type="checkbox" value="Orange">
+<input type="checkbox" value="Banana" checked> -->
+
+<!-- // Select all checked checkboxes
+const selectedCheckboxes = document.querySelectorAll('input[type="checkbox"]:checked');
+
+// Convert NodeList to Array and extract values
+const values = Array.from(selectedCheckboxes).map((checkbox) => checkbox.value);
+
+console.log(values); // Output: ['Apple', 'Banana'] -->
+
+
+
+<!-- How It Works:
+
+1. document.querySelectorAll() finds all the checkboxes that are checked:
+
+selectedCheckboxes = [checkbox1, checkbox3];
+
+(assuming Apple and Banana are selected).
+
+2. Array.from(selectedCheckboxes) converts the NodeList into an array:
+
+
+array = [checkbox1, checkbox3];
+
+3.
+.map((checkbox) => checkbox.value) extracts the value of each checkbox:
+
+values = ['Apple', 'Banana']; -->

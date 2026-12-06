@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Touch Event</title>
+    <script>
+        function handleDoubleTap() {
+            alert("Double tapped!");
+        }
+    </script>
+</head>
+<body>
+    <div style="width:200px; height:200px; background-color:lightgreen;" 
+         ontouchstart="handleDoubleTap()">Double tap on this box (mobile).</div>
+</body>
+</html>
+<!-- The ontouchstart event detects a touch interaction on mobile devices, here triggering an alert on a double-tap action. -->

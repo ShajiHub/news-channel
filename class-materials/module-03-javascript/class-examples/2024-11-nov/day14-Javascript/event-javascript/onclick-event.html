@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event - Onclick</title>
+</head>
+<body>
+    <style>
+        #info_box{
+            width:500px;
+            height:200px;
+            background-color: rgb(225, 136, 136);
+            text-align: center;
+            line-height: 200px;
+            font-size: 16px;
+            transition: all 0.6s ease-in-out;
+        }
+        button{
+            margin-top: 20px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+    <h1>Onclick Event</h1>
+    <div id="info_box">Click the button below</div>
+    <button id="change_box_style" onclick="handle_click()">Click me</button>
+    <!-- internal script -->
+     <script>
+        // capturing the DOM element in the variable or constant variable
+        const info_box_element = document.getElementById("info_box");
+        const button_element = document.getElementById("change_box_style");
+
+        function handle_click(){
+            info_box_element.style.backgroundColor = "Yellow";
+            info_box_element.style.fontSize = "24px";
+            info_box_element.style.color = "green";
+            // box.innerHTML = "You clicked the button and the style changed now";
+             info_box_element.textContent = "You clicked the button and the style changed now";
+             button_element.backgroundColor = "lightgreen;"
+        }
+
+     </script>
+</body>
+</html>

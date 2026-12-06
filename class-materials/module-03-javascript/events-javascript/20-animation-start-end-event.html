@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Event</title>
+    <style>
+        @keyframes slide {
+            from {left: 0;}
+            to {left: 300px;}
+        }
+
+        #animatedDiv {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            position: relative;
+            animation: slide 3s;
+        }
+    </style>
+    <script>
+        function animationStart() {
+            alert("Animation started");
+        }
+
+        function animationEnd() {
+            alert("Animation ended");
+        }
+    </script>
+</head>
+<body>
+    <div id="animatedDiv" onanimationstart="animationStart()" onanimationend="animationEnd()"></div>
+</body>
+</html>
+<!-- The onanimationstart and onanimationend events detect when the animation starts and ends, showing alerts respectively. -->

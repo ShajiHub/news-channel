@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving Object Game</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        #gameArea {
+            width: 600px;
+            height: 400px;
+            background-color: white;
+            border: 2px solid #333;
+            position: relative;
+        }
+
+        #player {
+            width: 50px;
+            height: 50px;
+            background-color: skyblue;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div id="gameArea">
+        <div id="player"></div>
+    </div>
+
+    <script>
+        const gameArea = document.getElementById('gameArea');
+        const player = document.getElementById('player');
+
+        // Get game area boundaries
+        const gameAreaBounds = gameArea.getBoundingClientRect();
+
+        // Player's initial position
+        let playerX = gameAreaBounds.width / 2 - player.offsetWidth / 2;
+        let playerY = gameAreaBounds.height / 2 - player.offsetHeight / 2;
+
+        // Set player position
+        player.style.left = playerX + "px";
+        player.style.top = playerY + "px";
+
+        // Movement settings
+        const speed = 10;
+
+        // Handle key presses
+        document.addEventListener('keydown', (e) => {
+            switch (e.key) {
+                case "ArrowUp":
+                    if (playerY - speed >= 0) {
+                        playerY -= speed;
+                    } else {
+                        alertBoundary("top");
+                    }
+                    break;
+                case "ArrowDown":
+                    if (playerY + speed + player.offsetHeight <= gameAreaBounds.height) {
+                        playerY += speed;
+                    } else {
+                        alertBoundary("bottom");
+                    }
+                    break;
+                case "ArrowLeft":
+                    if (playerX - speed >= 0) {
+                        playerX -= speed;
+                    } else {
+                        alertBoundary("left");
+                    }
+                    break;
+                case "ArrowRight":
+                    if (playerX + speed + player.offsetWidth <= gameAreaBounds.width) {
+                        playerX += speed;
+                    } else {
+                        alertBoundary("right");
+                    }
+                    break;
+            }
+
+            // Update player's position
+            player.style.left = playerX + "px";
+            player.style.top = playerY + "px";
+        });
+
+        // Alert the boundary hit
+        function alertBoundary(side) {
+            alert(`You hit the ${side} boundary!`);
+        }
+    </script>
+</body>
+</html>

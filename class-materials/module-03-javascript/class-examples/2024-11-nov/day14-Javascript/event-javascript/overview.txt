@@ -1,0 +1,11 @@
+https://scratch.mit.edu/projects/editor/?tutorial=getStarted
+
+To explore scratch block coding:
+
+switch 
+functions
+
+internal script
+
+Event handling
+dynamic css
