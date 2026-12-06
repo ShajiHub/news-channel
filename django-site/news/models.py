@@ -1,6 +1,6 @@
 from django.db import models
 
-# Models are the database tables (module 5, lesson 3).
+# Models are the database tables (module 6, lesson 3).
 # After changing this file run:  python manage.py makemigrations  then  python manage.py migrate
 
 

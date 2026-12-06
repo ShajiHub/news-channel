@@ -5,7 +5,7 @@ from django.contrib.auth.models import User
 
 from .models import ContactMessage
 
-# Forms check what the user typed on the server (module 5, lesson 4).
+# Forms check what the user typed on the server (module 6, lesson 4).
 # The JavaScript checks from module 3 are still useful, but anyone can switch
 # JavaScript off, so the server must check again.
 

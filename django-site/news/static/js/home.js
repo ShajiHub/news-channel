@@ -15,4 +15,4 @@ const now = new Date();
 const today = now.toLocaleDateString("en-CA", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
 document.getElementById("greeting").textContent = `${getGreeting(now.getHours())}! Today is ${today}.`;
 
-// In the Django site the news cards are built by the template from the database (module 5, lesson 3).
+// In the Django site the news cards are built by the template from the database (module 6, lesson 3).

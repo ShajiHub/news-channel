@@ -3,7 +3,7 @@ from django.urls import path
 
 from . import views
 
-# Each path connects a web address to a view (module 5, lesson 1).
+# Each path connects a web address to a view (module 6, lesson 1).
 # The name is what {% url 'name' %} uses in the templates.
 urlpatterns = [
     path("", views.home, name="home"),

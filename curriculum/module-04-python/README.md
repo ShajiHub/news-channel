@@ -10,7 +10,7 @@ The lessons follow the Nov 2024 class days, with examples from the Nov 2024, Jan
 | 18 | [If, while and dictionaries](day18-if-while.md) | The readers' poll |
 | 19 | [For loops, functions and scope](day19-for-functions.md) | Functions for the news desk |
 | 20 | [Modules and a menu program](day20-modules-menu-program.md) | The news desk that updates the website |
-| Bonus | [Flask: your first Python web page](bonus-flask.md) | A bridge to module 5 |
+| Bonus | [Flask: your first Python web page](bonus-flask.md) | A bridge to module 6 (Django) |
 
 **Before day 17:** install Python from <https://www.python.org/downloads/> (on Windows, tick "Add python.exe to PATH") and the VS Code Python extension. Check with `python --version`.
 

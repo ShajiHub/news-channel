@@ -33,7 +33,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
-    "news",  # our app (module 5, lesson 1)
+    "news",  # our app (module 6, lesson 1)
     "django.contrib.admin",
     "django.contrib.auth",
     "django.contrib.contenttypes",
@@ -129,7 +129,7 @@ MAILERS = {
     },
 }
 
-# After login and logout, go back to the home page (module 5, lesson 5)
+# After login and logout, go back to the home page (module 6, lesson 5)
 LOGIN_URL = "login"
 LOGIN_REDIRECT_URL = "home"
 LOGOUT_REDIRECT_URL = "home"

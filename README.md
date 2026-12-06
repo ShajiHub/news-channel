@@ -1,6 +1,6 @@
 # NB News: learn web development by building a news website
 
-This repository is a beginner course. Over five modules you build **NB News**, a news channel website, starting with one HTML page and ending with a Django site that saves form data to a database.
+This repository is a beginner course. Over six modules you build **NB News**, a news channel website, starting with one HTML page and ending with a Django site that saves form data to a database.
 
 ## How the repository is organised
 
@@ -8,10 +8,12 @@ This repository is a beginner course. Over five modules you build **NB News**, a
 |---|---|
 | [`site/`](site/) | The NB News website. This is the working project that grows through the course. |
 | [`curriculum/`](curriculum/) | The lessons: one folder per module, one file per day. Start here. |
-| [`class-materials/`](class-materials/) | The instructor's class files, day by day, including the Python and Django days. `module-03-javascript/` and `module-04-python/` have the JavaScript and Python days from the Nov 2024, Jan 2025 and Mar 2025 cohorts; `module-05-django/` has more Django projects. |
+| [`class-materials/`](class-materials/) | The instructor's class files, day by day, including the Python and Django days. `module-03-javascript/` and `module-04-python/` have the JavaScript and Python days from the Nov 2024, Jan 2025 and Mar 2025 cohorts; `module-06-django/` has more Django projects. |
 | [`practice programs - HTML-CSS/`](practice%20programs%20-%20HTML-CSS/) | Short practice exercises for HTML, CSS and JavaScript. |
+| [`sql/`](sql/) | The NB News practice database for module 5: `nbnews.sql` and `try_sql.py`. |
+| [`presentations/`](presentations/) | One slide deck and one learner handout per module, for teaching and self-study. |
 | [`python/`](python/) | The NB News Python programs from module 4: the readers' poll and the news desk. |
-| [`django-site/`](django-site/) | NB News as a Django web application, the finished project from module 5. |
+| [`django-site/`](django-site/) | NB News as a Django web application, the finished project from module 6. |
 
 ## The course
 
@@ -21,7 +23,8 @@ This repository is a beginner course. Over five modules you build **NB News**, a
 | [2. Layout, Bootstrap and multi-page sites](curriculum/module-02-layout-bootstrap-multipage/) | 5 to 11 | Positioning, Flexbox, grid, Bootstrap, cards, forms, responsive design | News cards, gallery, contact and weather pages, working on phones |
 | [3. Forms and JavaScript](curriculum/module-03-forms-javascript/) | 12 to 16 | Variables, if, switch, functions, loops, arrays, events, RegEx validation, fetch | Greeting, news cards from data, dark theme, login modal, live sign-up checks, live weather |
 | [4. Python](curriculum/module-04-python/) | 17 to 20 | Variables, print, if, while, for, functions, dictionaries, modules, files | A readers' poll and a news desk program that adds stories to the home page |
-| [5. Django (or Flask)](curriculum/module-05-django/) | after Python | Projects and apps, templates, static files, models, forms, admin, accounts | NB News served by Django: stories from the database, contact form saved, sign-up and login |
+| [5. SQL and databases](curriculum/module-05-sql-databases/) | after Python | Tables, SELECT, WHERE, ORDER BY, INSERT, UPDATE, DELETE, JOIN, SQLite from Python | A practice database of stories, reporters and contact messages |
+| [6. Django (or Flask)](curriculum/module-06-django/) | after SQL | Projects and apps, templates, static files, models, forms, admin, accounts | NB News served by Django: stories from the database, contact form saved, sign-up and login |
 
 ## Running the site
 

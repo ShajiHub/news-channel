@@ -1,5 +1,5 @@
 # Adds the four starter stories from site/js/news-data.js, so the home page
-# is not empty the first time you run the site (module 5, lesson 3).
+# is not empty the first time you run the site (module 6, lesson 3).
 from django.db import migrations
 
 STARTER_STORIES = [

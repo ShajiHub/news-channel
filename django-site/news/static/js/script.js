@@ -32,7 +32,7 @@ if (themeButton) {
     });
 }
 
-// ---------- Login modal (module 3, day 15; Django version, module 5 lesson 5) ----------
+// ---------- Login modal (module 3, day 15; Django version, module 6 lesson 5) ----------
 // In the Django site the modal HTML is in layout.html and its form posts to Django's login view,
 // so this script only opens and closes it. When someone is logged in, there is no modal.
 const loginLink = document.getElementById("loginLink");

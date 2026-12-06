@@ -1,6 +1,6 @@
 # NB News in Django
 
-The NB News website from [`site/`](../site/), served by Django: the pages share one layout, the news stories come from a database, the contact form saves messages, and visitors can sign up, log in and log out. This is the finished project for [module 5](../curriculum/module-05-django/).
+The NB News website from [`site/`](../site/), served by Django: the pages share one layout, the news stories come from a database, the contact form saves messages, and visitors can sign up, log in and log out. This is the finished project for [module 6](../curriculum/module-06-django/).
 
 ## Run it
 
