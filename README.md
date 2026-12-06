@@ -49,3 +49,9 @@ Modules 3 to 5 are being written. Their class files are already in `class-materi
 - Bootstrap icons: <https://icons.getbootstrap.com/>
 - A guide to Flexbox: <https://css-tricks.com/snippets/css/a-guide-to-flexbox/>
 - Placeholder images: <https://placehold.jp/en.html> · Dummy text: <https://loremipsum.io/>
+
+## Credits
+
+This course was written and taught by **Shaji** ([ShajiHub](https://github.com/ShajiHub)) for the Coding for Future program. The class materials, examples, practice programs, project brief and the NB News website design are Shaji's own work from teaching several cohorts.
+
+Claude (an AI assistant from Anthropic) helped organise these materials into this repository: grouping the class files into modules and lessons, writing lesson outlines that point to Shaji's examples, and fixing and extending the website code for each module. All the teaching content comes from Shaji.
