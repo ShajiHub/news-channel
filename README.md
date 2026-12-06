@@ -1,11 +1,51 @@
+# NB News: learn web development by building a news website
 
-1. Find a way to connect pages
-2. Add a video with NEWS CHANNEL heading on the center.
-3. Add a link for signup page.
-4. create a link for login and open the form as modal.
-5. Edit a weather page and create a forecast information. Follow the link for the designs https://www.cp24.com/weather
-6. Please make sure to use the primary and secondary colors we chose for website
-7. Make sure to have proper padding and margin. you can use bootstrap or regular. try to give priority to bootstrap.
-8. for fonts you can choose from between 1 - 5 fonts from the below link: https://kinsta.com/blog/best-google-fonts/
-9. For Bootstrap 5 example links: https://getbootstrap.com/docs/5.0/examples/
-     
+This repository is a beginner course. Over five modules you build **NB News**, a news channel website, starting with one HTML page and ending with a Django site that saves form data to a database.
+
+## How the repository is organised
+
+| Folder | What is in it |
+|---|---|
+| [`site/`](site/) | The NB News website. This is the working project that grows through the course. |
+| [`curriculum/`](curriculum/) | The lessons: one folder per module, one file per day. Start here. |
+| [`class-materials/`](class-materials/) | The instructor's class files, day by day, including the Python and Django days. |
+| [`practice programs - HTML-CSS/`](practice%20programs%20-%20HTML-CSS/) | Short practice exercises for HTML, CSS and JavaScript. |
+
+## The course
+
+| Module | Days | What you learn | What the site gets |
+|---|---|---|---|
+| [1. HTML and CSS basics](curriculum/module-01-html-css-basics/) | 1 to 4 | Tags, page structure, class and id, colours, fonts, margin and padding | The home page with a nav bar and top story |
+| 2. Layout, Bootstrap and multi-page sites | 5 to 11 | Flexbox, grid, positioning, Bootstrap, cards, responsive design | Weather, gallery and contact pages, linked together |
+| 3. Forms and JavaScript | 12 to 16 | Forms, the DOM, events, form validation, local storage | Sign-up validation, login modal, footer year |
+| 4. Python | 17 to 20 | Variables, if, loops, functions, modules | Small Python programs (to-do list, voting, calculator) |
+| 5. Django (or Flask) | after Python | Projects and apps, templates, static files, models, forms, admin | NB News served by Django, contact form saved to a database |
+
+Modules 2 to 5 are being written. Their class files are already in `class-materials/`.
+
+## Running the site
+
+1. Install [VS Code](https://code.visualstudio.com/) and the **Live Server** extension.
+2. Open this repository folder in VS Code.
+3. Right-click `site/index.html` and choose **Open with Live Server**.
+
+## Site requirements (the project brief)
+
+1. Connect all the pages with a navigation bar.
+2. Add a video with a NEWS CHANNEL heading in the centre.
+3. Add a link to the sign-up page.
+4. Create a login link that opens the form as a modal.
+5. Build a weather page with forecast information (design idea: <https://www.cp24.com/weather>).
+6. Use the website's primary and secondary colours.
+7. Use proper padding and margin. You can use Bootstrap or plain CSS; try Bootstrap first.
+8. Choose 1 to 5 fonts from <https://kinsta.com/blog/best-google-fonts/>.
+9. Bootstrap 5 examples: <https://getbootstrap.com/docs/5.0/examples/>
+
+## Useful links
+
+- MDN Web Docs: <https://developer.mozilla.org/en-US/>
+- W3Schools: <https://www.w3schools.com/>
+- Bootstrap 5: <https://getbootstrap.com/docs/5.0/getting-started/introduction/>
+- Bootstrap icons: <https://icons.getbootstrap.com/>
+- A guide to Flexbox: <https://css-tricks.com/snippets/css/a-guide-to-flexbox/>
+- Placeholder images: <https://placehold.jp/en.html> · Dummy text: <https://loremipsum.io/>
