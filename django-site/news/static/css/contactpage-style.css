@@ -1,0 +1,94 @@
+.cformSettings{
+    background-color: #ebebc7;
+    text-align: center;
+    padding:40px;
+    height:1000px;
+}
+
+.contactTitle{
+   text-align: center;
+   padding: 20px;
+   font-family: "DM Sans", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 1000;
+   font-style: normal;
+   color:#3232c1;
+}
+.cformSettings > input,textarea{
+    width:60%;
+    font-size: 25px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    border:1px solid rgb(158, 152, 152);
+
+}
+.cformSettings > input:hover,textarea:hover{
+    background-color: rgb(244, 244, 172);
+    border-radius: 4px;
+}
+
+
+
+.locationContainer{
+    display:flex;
+    /* flex-direction: column; */
+    /* flex-direction:column-reverse; */
+    justify-content: center;
+    
+    flex-wrap: wrap;
+}
+.locBG{
+      
+    /* height:320px; */
+    width:30%;
+    padding:10px 10px;
+    /* padding:40px 40px; */
+}
+
+.locationMaps{
+    padding:40px;
+    text-align: center;
+}
+
+/* sign-up page (module 3, day 15) */
+.pwdWrap{
+    position:relative;
+    display:inline-block;
+    width:60%;
+}
+.cformSettings .pwdWrap > input{
+    width:100%;
+    font-size: 25px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    border:1px solid rgb(158, 152, 152);
+}
+.togglePwd{
+    position:absolute;
+    right:8px;
+    top:6px;
+    border:none;
+    background:none;
+    font-size:22px;
+}
+.errorMsgs{
+    display:none;
+    background-color:#fff3cd;
+    color:#b00020;
+    padding:10px;
+    margin:10px auto;
+    width:60%;
+    border-radius:4px;
+}
+/* red and green borders from the live checks */
+.cformSettings input.is-invalid{
+    border:2px solid #dc3545;
+}
+.cformSettings input.is-valid{
+    border:2px solid #198754;
+}
+
+/* the login page form is shorter than the contact form (module 5) */
+.cformSettings.loginPage{
+    height:auto;
+}

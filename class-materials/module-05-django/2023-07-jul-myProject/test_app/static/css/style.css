@@ -1,0 +1,78 @@
+
+*,html{
+    margin:0;
+    box-sizing: border-box;
+}
+main{
+    position: relative;
+    
+ 
+    background-color: rgb(251, 246, 246);
+
+}
+.box{
+   
+    position: relative;
+    width:100%;
+    overflow: hidden;
+}
+.mainVideo{
+    position:relative;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+    margin: auto;
+}
+.v-box{
+    position: absolute;
+    top:50px;
+    line-height: 300px;
+    width: 100%;
+}
+
+.v-box > span{
+
+    color: rgb(235, 211, 174);
+    /* display:inline-flex; */
+    line-height: 90px;
+    font-family: 'Inconsolata', monospace;
+    font-size:35px;
+    background-color:#5d56534d;
+}
+
+/* contact settings */
+
+.contact_container{
+    position:relative;
+    max-width: 1000px;
+
+    margin: auto;
+    margin-top: 60px;
+    padding:30px;
+}
+.contactFrm{
+    padding:30px;
+    margin: 10px;
+    border: 2px solid black;
+    background-color: rgba(54, 61, 61,0.3);
+}
+
+/* end of contact */
+/* programs settings */
+
+.programs_container{
+    position:relative;
+    max-width: 1000px;
+
+    margin: auto;
+    margin-top: 60px;
+    padding:30px;
+}
+
+
+/* end of programs */
+
+.foot{
+    bottom: 0;
+    position: relative;
+}

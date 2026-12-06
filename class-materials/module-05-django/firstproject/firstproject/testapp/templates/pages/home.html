@@ -1,0 +1,38 @@
+
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+<main class="mainContainer">
+       
+    <!-- <img class="mainContainerImg" src="assets\codingYouth.jpg" alt="bg"> -->
+    <video class="mainContainerImg" id="video" autoplay muted loop>
+        {% load static %}
+        <source src="{% static 'assets/headerVideo.mp4' %}" type="video/mp4">
+    </video>
+    
+    <div class="">
+        <p class="addStyleCFF">Coding for Future Program</p> 
+    </div>
+       
+    <form class="addspace" action="">
+                <button onClick="location.href='/enroll'" class="btn btn-success btn-lg enrollBtn" type="button">Enroll Now</button>
+    </form>
+    
+    <div onClick="location.href='https://tno-toronto.org/'" class="mainDiv div1">
+       <p class="addStyleTNO">TNO</p> 
+       
+    </div>
+    <div class="mainDiv">
+        {% load static %}
+        <img class="image" src="{% static 'assets/coding.jpg' %}" alt="coding">
+        
+            
+    </div>
+    <div onClick="location.href='https://www.youtube.com/watch?v=Tb8-v21yAq8'" class="mainDiv div3">
+        <p class="addStyleTNO">YESS</p>  
+
+    </div>
+
+</main>
+
+    {% endblock %}

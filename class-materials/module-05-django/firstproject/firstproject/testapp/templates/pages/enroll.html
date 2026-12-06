@@ -1,0 +1,25 @@
+
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+
+<main class="mainContainer">
+    {% load static %}  
+    <img class="mainContainerImg" src="{% static 'assets/codingYouth.jpg' %}" alt="coding">
+       
+    <h2 class="eText addspace">Enrollment Form</h2>
+    
+    <div class="enrollFormDiv">
+        
+        <form class="addspace enrollFrm" action="/enroll" method="POST">
+          <p style="color: rgb(51, 136, 20)">{{Message}}</p> 
+          {% csrf_token %}
+          {{ clientForm|linebreaksbr }}
+          <button  type="submit" class="btn btn-primary addspace">Submit</button>
+        </form>
+       
+    </div>
+
+</main>
+
+{% endblock %}

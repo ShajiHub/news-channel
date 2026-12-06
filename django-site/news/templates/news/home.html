@@ -1,0 +1,76 @@
+{% extends "layout.html" %}
+{% load static %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+    <main id="" class="mainSettings">
+        <p id="home" class="siteName">NB News</p>
+        <!-- module 3, day 13: home.js writes a greeting and today's date here -->
+        <p id="greeting" class="greeting"></p>
+        <!-- stories div -->
+        <div id="news" class="stories">
+            <span class="stitle storiesTitle">TOP STORY</span>
+            <!-- module 2, day 6: the box is relative, so the headline can be absolute inside it -->
+            <div class="topStory">
+                <img class="newsBG" src="{% static 'assets/bk/newsBG.jpg' %}" alt="Newspaper and a glass of tea">
+                <a class="aLink" href="https://loremipsum.io/">Lorem ipsum dolor sit amet, consectetur adipiscing elit</a>
+            </div>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et magna aliqua. Rhoncus mattis rhoncus urna neque viverra justo nec. Sem nulla pharetra diam sit. At tellus at urna condimentum. Lorem donec massa sapien faucibus. 
+                
+            </p>
+
+            <div class="storyGrid">
+     
+                <img class="imgBG img1" src="{% static 'assets/bk/sBkg.jpg' %}" alt="Story photo">
+                <img class="imgBG img2" src="{% static 'assets/bk/sBkg.jpg' %}" alt="Story photo">
+                <img class="imgBG img3" src="{% static 'assets/bk/sBkg.jpg' %}" alt="Story photo">
+                <img class="imgBG img4" src="{% static 'assets/bk/newsBG.jpg' %}" alt="Story photo">
+                
+            </div>
+      
+        </div>
+        <div id="feature" class="featured">
+            <span class="stitle storiesTitle">FEATURED</span>
+            <p>
+                Iaculis nunc sed augue lacus viverra vitae congue eu consequat. Blandit cursus risus at ultrices mi. Amet est placerat in egestas erat imperdiet. Sed velit dignissim sodales ut eu. In nisl nisi scelerisque eu ultrices vitae auctor eu augue. Risus sed vulputate odio ut. Vel quam elementum pulvinar etiam. Non tellus orci ac auctor. At in tellus integer feugiat scelerisque varius morbi enim. Et netus et malesuada fames ac turpis. Urna duis convallis convallis tellus id interdum. Malesuada fames ac turpis egestas integer eget. Ultricies mi eget mauris pharetra et ultrices neque. Porta nibh venenatis cras sed felis eget velit aliquet. Tortor id aliquet lectus proin nibh. Euismod quis viverra nibh cras pulvinar mattis nunc sed. Turpis nunc eget lorem dolor sed viverra ipsum nunc. Sed nisi lacus sed viverra tellus in hac.
+            </p>
+        </div>
+        <!-- module 2, day 8: Bootstrap grid and cards.
+             module 5: the cards come from the Story table in the database -->
+        <div id="newsDiv" class="News container-fluid my-4">
+            <div id="newsCards" class="row g-4">
+                <!-- module 5, lesson 3: one card per Story in the database -->
+                {% for story in stories %}
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card h-100 newsCard">
+                        <img src="{% static story.image %}" class="card-img-top" alt="{{ story.category }} news photo">
+                        <div class="card-body">
+                            <h5 class="card-title">{{ story.category|upper }}</h5>
+                            <p class="card-text fw-bold">{{ story.title }}</p>
+                            <p class="card-text">{{ story.summary }}</p>
+                            <a href="#" class="btn btn-dark btn-sm">Read more</a>
+                        </div>
+                    </div>
+                </div>
+                {% empty %}
+                <p>No stories yet. Add some in the admin at /admin.</p>
+                {% endfor %}
+            </div>
+        </div>
+        <div id="sVideo" class="siteVideo">
+        
+        </div>
+        
+        <div id="lStyle" class="lifeStyle">
+          <a href="https://lovepik.com/images/png-color-clipart.html">Color Clipart Png vectors by Lovepik.com</a>  
+        </div>
+        <div class="topClass"><a href="#home"><img src="{% static 'assets/locations/go-to-top.png' %}" alt="Back to top"></a></div>
+        
+    </main>
+{% endblock %}
+
+{% block extra_js %}
+    <script src="{% static 'js/home.js' %}"></script>
+{% endblock %}

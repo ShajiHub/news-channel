@@ -1,0 +1,42 @@
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+<main>
+    <span id="titleInfo">Gallery</span>
+    <div class="contact_container">
+        <br>
+       <form class="contactFrm" action="/contact" method="POST">
+        <p style="color:green">{{Message}}</p>
+        {%csrf_token%}
+        {{ contactForm }}
+        <button type="submit" class="btn btn-primary">Submit</button>
+       </form>
+       <br>
+    </div>
+    
+  </main>
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

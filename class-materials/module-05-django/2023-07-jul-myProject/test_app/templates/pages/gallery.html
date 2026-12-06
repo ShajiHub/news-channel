@@ -1,0 +1,47 @@
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+
+
+<main>
+    <span id="titleInfo">Gallery</span>
+    <div class="slides_container">
+        {% load static%}
+        <div class="slides"><img class="gimg" src="{% static 'assets/fall.jpg' %}" alt="fall"></div>
+        <div class="slides"><img class="gimg" src="{% static 'assets/spring.jpg' %}" alt="spring"></div>
+        <div class="slides"><img class="gimg" src="{% static 'assets/summer.jpg'%}" alt="summer"></div>
+        <div class="slides"><img class="gimg" src="{% static 'assets/winter.jpg' %}" alt="winter"></div>
+        <a class="prev" onclick="changeSlides(-1)" >&#10092;</a>
+        <a class="next" onclick="changeSlides(1)" >&#10093;</a>
+    </div>
+    <script>
+        let set_index=1;
+        dispSlides(set_index);
+
+        function changeSlides(click_val){
+            dispSlides(set_index += click_val);
+        }
+
+        function dispSlides(current_index){
+            let i;
+            let all_slides = document.getElementsByClassName("slides");
+            // alert(all_slides.length);
+
+            if(current_index > all_slides.length){
+                set_index=1;
+            }
+            if(current_index < 1){
+                set_index = all_slides.length;
+            }
+
+            for(i=0; i<all_slides.length; i++){
+                all_slides[i].style.display="none";
+            }
+            all_slides[set_index-1].style.display="block";
+        }
+        
+
+    </script>
+
+  </main>
+{% endblock %}  

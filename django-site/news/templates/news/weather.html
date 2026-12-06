@@ -1,0 +1,103 @@
+{% extends "layout.html" %}
+{% load static %}
+
+{% block title %}Weather{% endblock %}
+{% block extra_css %}<link rel="stylesheet" href="{% static 'css/weather.css' %}">{% endblock %}
+
+{% block content %}
+    <main class="mainSettings">
+        <h2 class="contactTitle">WEATHER</h2>
+        <!-- module 2, day 11: the layout uses the Bootstrap grid.
+             module 3, day 16: weather.js fetches the real forecast and replaces the placeholder numbers. -->
+        <section class="currentWeather row align-items-center p-4 mb-4">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-1">Toronto, ON</p>
+                <p id="currentTemp" class="currentTemp mb-0">2&deg;C</p>
+                <p id="currentText" class="mb-0">Feels like -3&deg;C &middot; Mostly cloudy</p>
+                <p id="weatherStatus" class="small mt-2 mb-0">Sample data. Loading the live forecast...</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <i id="currentIcon" class="bi bi-cloud-sun currentIcon" aria-hidden="true"></i>
+            </div>
+        </section>
+
+        <h3 class="stitle mb-3">7-DAY FORECAST</h3>
+        <div id="forecast" class="row row-cols-2 row-cols-md-4 g-3 mb-4 forecastRow">
+                <div class="col">
+                    <div class="card text-center h-100 forecastCard">
+                        <div class="card-body">
+                            <h6 class="card-title">Mon</h6>
+                            <i class="bi bi-sun forecastIcon" aria-hidden="true"></i>
+                            <p class="small mb-1">Sunny</p>
+                            <p class="mb-0"><strong>3&deg;</strong> <span class="text-muted">-4&deg;</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card text-center h-100 forecastCard">
+                        <div class="card-body">
+                            <h6 class="card-title">Tue</h6>
+                            <i class="bi bi-cloud-sun forecastIcon" aria-hidden="true"></i>
+                            <p class="small mb-1">Mostly sunny</p>
+                            <p class="mb-0"><strong>2&deg;</strong> <span class="text-muted">-5&deg;</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card text-center h-100 forecastCard">
+                        <div class="card-body">
+                            <h6 class="card-title">Wed</h6>
+                            <i class="bi bi-cloud forecastIcon" aria-hidden="true"></i>
+                            <p class="small mb-1">Cloudy</p>
+                            <p class="mb-0"><strong>0&deg;</strong> <span class="text-muted">-6&deg;</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card text-center h-100 forecastCard">
+                        <div class="card-body">
+                            <h6 class="card-title">Thu</h6>
+                            <i class="bi bi-cloud-snow forecastIcon" aria-hidden="true"></i>
+                            <p class="small mb-1">Snow</p>
+                            <p class="mb-0"><strong>-2&deg;</strong> <span class="text-muted">-8&deg;</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card text-center h-100 forecastCard">
+                        <div class="card-body">
+                            <h6 class="card-title">Fri</h6>
+                            <i class="bi bi-cloud-snow forecastIcon" aria-hidden="true"></i>
+                            <p class="small mb-1">Flurries</p>
+                            <p class="mb-0"><strong>-3&deg;</strong> <span class="text-muted">-9&deg;</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card text-center h-100 forecastCard">
+                        <div class="card-body">
+                            <h6 class="card-title">Sat</h6>
+                            <i class="bi bi-cloud-sun forecastIcon" aria-hidden="true"></i>
+                            <p class="small mb-1">Sun and cloud</p>
+                            <p class="mb-0"><strong>1&deg;</strong> <span class="text-muted">-6&deg;</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card text-center h-100 forecastCard">
+                        <div class="card-body">
+                            <h6 class="card-title">Sun</h6>
+                            <i class="bi bi-sun forecastIcon" aria-hidden="true"></i>
+                            <p class="small mb-1">Sunny</p>
+                            <p class="mb-0"><strong>4&deg;</strong> <span class="text-muted">-3&deg;</span></p>
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+    </main>
+{% endblock %}
+
+{% block extra_js %}
+    <script src="{% static 'js/weather.js' %}"></script>
+{% endblock %}

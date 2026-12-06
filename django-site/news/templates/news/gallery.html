@@ -1,0 +1,39 @@
+{% extends "layout.html" %}
+{% load static %}
+
+{% block title %}Gallery{% endblock %}
+{% block extra_css %}<link rel="stylesheet" href="{% static 'css/gallery_script.css' %}">{% endblock %}
+
+{% block content %}
+    <main class="mainSettings">
+        <h2 class="contactTitle">GALLERY</h2>
+        <!-- module 2, day 7: a responsive gallery with CSS grid. No media query needed:
+             auto-fill makes as many 250px columns as fit the screen. -->
+        <div class="galleryGrid">
+            <figure class="galleryItem">
+                <img src="{% static 'assets/bk/newsBG.jpg' %}" alt="Newspaper and tea">
+                <figcaption>Top story</figcaption>
+            </figure>
+            <figure class="galleryItem">
+                <img src="{% static 'assets/bk/sBkg.jpg' %}" alt="Phone, plant and coffee">
+                <figcaption>Morning news</figcaption>
+            </figure>
+            <figure class="galleryItem">
+                <img src="{% static 'assets/locations/office1.jpg' %}" alt="Our office">
+                <figcaption>Our newsroom</figcaption>
+            </figure>
+            <figure class="galleryItem">
+                <img src="{% static 'assets/bk/sBkg.jpg' %}" alt="Phone, plant and coffee">
+                <figcaption>Tech</figcaption>
+            </figure>
+            <figure class="galleryItem">
+                <img src="{% static 'assets/bk/newsBG.jpg' %}" alt="Newspaper and tea">
+                <figcaption>World</figcaption>
+            </figure>
+            <figure class="galleryItem">
+                <img src="{% static 'assets/locations/office1.jpg' %}" alt="Our office">
+                <figcaption>Behind the scenes</figcaption>
+            </figure>
+        </div>
+    </main>
+{% endblock %}
