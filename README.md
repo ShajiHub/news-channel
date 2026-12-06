@@ -16,12 +16,12 @@ This repository is a beginner course. Over five modules you build **NB News**, a
 | Module | Days | What you learn | What the site gets |
 |---|---|---|---|
 | [1. HTML and CSS basics](curriculum/module-01-html-css-basics/) | 1 to 4 | Tags, page structure, class and id, colours, fonts, margin and padding | The home page with a nav bar and top story |
-| 2. Layout, Bootstrap and multi-page sites | 5 to 11 | Flexbox, grid, positioning, Bootstrap, cards, responsive design | Weather, gallery and contact pages, linked together |
+| [2. Layout, Bootstrap and multi-page sites](curriculum/module-02-layout-bootstrap-multipage/) | 5 to 11 | Positioning, Flexbox, grid, Bootstrap, cards, forms, responsive design | News cards, gallery, contact and weather pages, working on phones |
 | 3. Forms and JavaScript | 12 to 16 | Forms, the DOM, events, form validation, local storage | Sign-up validation, login modal, footer year |
 | 4. Python | 17 to 20 | Variables, if, loops, functions, modules | Small Python programs (to-do list, voting, calculator) |
 | 5. Django (or Flask) | after Python | Projects and apps, templates, static files, models, forms, admin | NB News served by Django, contact form saved to a database |
 
-Modules 2 to 5 are being written. Their class files are already in `class-materials/`.
+Modules 3 to 5 are being written. Their class files are already in `class-materials/`.
 
 ## Running the site
 
